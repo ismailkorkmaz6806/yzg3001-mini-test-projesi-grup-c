@@ -56,9 +56,9 @@ coverage html -d kapsama
 ### İsmail Korkmaz — Test Yöneticisi
 - [x] **1. Hafta:** Grup listesi & rol dağılımı, Bileşen 1 (Test esası & belirsizlikler), Bileşen 6 (Risk analizi taslağı)
 - [x] **2. Hafta:** Bileşen 5 (Kullanıcı hikâyesi, INVEST kontrolü, 5 Given/When/Then kabul kriteri)
-- [ ] **3. Hafta:** Bileşen 4 (Ek B keşif testi şartnamesi + 30–45 dk oturum notları + hata tahmini)
-- [ ] **3. Hafta:** Bileşen 7 (Bulunan tüm hatalar için Ek A hata raporları `H-01`, `H-02`, …)
-- [ ] **4. Hafta:** 1–2 sayfalık değerlendirme raporu, AI kullanım paragrafı, `rapor.pdf` ve final `.zip` derlemesi
+- [x] **3. Hafta:** Bileşen 4 (Ek B keşif testi şartnamesi + 40 dk oturum notları + hata tahmini → `rapor/bilesen4_kesif_testi.md`)
+- [x] **3. Hafta:** Bileşen 7 (Bulunan 5 kök hata için Ek A hata raporları `H-01` – `H-05` → `rapor/bilesen7_hata_raporlari_ve_degerlendirme.md`)
+- [x] **4. Hafta:** 1–2 sayfalık değerlendirme raporu, AI kullanım paragrafı, final `rapor/rapor.pdf` ve `Grup_C_Mini_Test_Projesi_Teslim.zip` derlemesi
 
 ### Oğuzhan İnce — Kara Kutu Sorumlusu
 - [x] **1. Hafta:** Gereksinim incelemesi, belirsizliklerin kara kutu analizi (`B1–B6`), test koşulları (`TK-01`–`TK-10`) ve izlenebilirlik taslağı (`rapor/oguzhan_1_hafta_test_kosullari.pdf` / `.md`)
@@ -69,8 +69,8 @@ coverage html -d kapsama
 - [x] **3. Hafta:** Bulunan 5 hatanın kara kutu teknikleriyle eşleştirilmesi, doğrulama ve maskeleme analizi (`rapor/oguzhan_3_hafta_hata_eslestirme_ve_dogrulama.pdf` / `.md`)
 
 ### R. Talha Sarıca — Beyaz Kutu ve Otomasyon Sorumlusu
-- [ ] **3. Hafta:** Oğuzhan'ın `TD-xx` tablosuna göre `tests/test_not_hesaplama.py` dosyasını yazmak
-- [ ] **3. Hafta:** `coverage run --branch` ile ifade ve dal kapsaması ölçmek, çıktıyı `kapsama/` klasörüne koymak
-- [ ] **3. Hafta:** Dal kapsaması %100 değilse eksik dallar için ek test yazmak ve tabloda göstermek
-- [ ] **3. Hafta:** *"%100 dal kapsaması tüm hataları bulur mu?"* yorumunu yazmak
-- [ ] **3. Hafta:** `pytest -v` ve başarısız test çıktılarını `kanitlar/` klasörüne kaydetmek
+- [x] **3. Hafta:** Oğuzhan'ın `TD-xx` tablosuna göre `tests/test_not_hesaplama.py` dosyasını yazmak (`TD-01`–`TD-88`)
+- [x] **3. Hafta:** `coverage run --branch` ile ifade ve dal kapsaması ölçmek, çıktıyı `kapsama/` klasörüne koymak
+- [x] **3. Hafta:** Dal kapsaması %100 değilse eksik dallar için ek test (`TD-88`) yazmak ve tabloda göstermek (`%100` ifade & dal)
+- [x] **3. Hafta:** *"%100 dal kapsaması tüm hataları bulur mu?"* yorumunu yazmak (`rapor/3_hafta_beyaz_kutu_otomasyon.md`)
+- [x] **3. Hafta:** `pytest -v` ve başarısız test çıktılarını `kanitlar/` klasörüne kaydetmek
