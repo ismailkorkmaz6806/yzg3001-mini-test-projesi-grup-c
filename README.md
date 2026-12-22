@@ -55,16 +55,16 @@ coverage html -d kapsama
 
 ### İsmail Korkmaz — Test Yöneticisi
 - [x] **1. Hafta:** Grup listesi & rol dağılımı, Bileşen 1 (Test esası & belirsizlikler), Bileşen 6 (Risk analizi taslağı)
-- [ ] **2. Hafta:** Bileşen 5 (Kullanıcı hikâyesi, INVEST kontrolü, 4 Given/When/Then kabul kriteri)
+- [x] **2. Hafta:** Bileşen 5 (Kullanıcı hikâyesi, INVEST kontrolü, 5 Given/When/Then kabul kriteri)
 - [ ] **3. Hafta:** Bileşen 4 (Ek B keşif testi şartnamesi + 30–45 dk oturum notları + hata tahmini)
 - [ ] **3. Hafta:** Bileşen 7 (Bulunan tüm hatalar için Ek A hata raporları `H-01`, `H-02`, …)
 - [ ] **4. Hafta:** 1–2 sayfalık değerlendirme raporu, AI kullanım paragrafı, `rapor.pdf` ve final `.zip` derlemesi
 
 ### Oğuzhan İnce — Kara Kutu Sorumlusu
-- [ ] **2. Hafta:** Denklik payları tablosu (geçerli/geçersiz) ve kapsama oranı hesabı
-- [ ] **2. Hafta:** 2 değerli ve 3 değerli BVA değerleri + farkın örnekle açıklaması
-- [ ] **2. Hafta:** İki farklı kural grubu için karar tablosu (tam tablo + sadeleştirme + gerekçeler)
-- [ ] **2. Hafta:** Tüm `TD-xx` test durumlarını (`Kimlik, Koşul, Ön Koşul, Girdi, Beklenen Sonuç`) hazırlayıp `rapor/` içine eklemek
+- [x] **2. Hafta:** Denklik payları tablosu (geçerli/geçersiz) ve kapsama oranı hesabı (`31/31 — %100`)
+- [x] **2. Hafta:** 2 değerli ve 3 değerli BVA değerleri + farkın örnekle açıklaması
+- [x] **2. Hafta:** İki farklı kural grubu için karar tablosu (tam tablo + sadeleştirme + gerekçeler)
+- [x] **2. Hafta:** Tüm `TD-01` – `TD-87` test durumlarını hazırlayıp `rapor/oguzhan_2_hafta_kara_kutu.pdf` olarak eklemek
 
 ### R. Talha Sarıca — Beyaz Kutu ve Otomasyon Sorumlusu
 - [ ] **3. Hafta:** Oğuzhan'ın `TD-xx` tablosuna göre `tests/test_not_hesaplama.py` dosyasını yazmak
