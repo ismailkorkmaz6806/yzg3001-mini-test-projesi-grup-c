@@ -61,10 +61,12 @@ coverage html -d kapsama
 - [ ] **4. Hafta:** 1–2 sayfalık değerlendirme raporu, AI kullanım paragrafı, `rapor.pdf` ve final `.zip` derlemesi
 
 ### Oğuzhan İnce — Kara Kutu Sorumlusu
+- [x] **1. Hafta:** Gereksinim incelemesi, belirsizliklerin kara kutu analizi (`B1–B6`), test koşulları (`TK-01`–`TK-10`) ve izlenebilirlik taslağı (`rapor/oguzhan_1_hafta_test_kosullari.pdf` / `.md`)
 - [x] **2. Hafta:** Denklik payları tablosu (geçerli/geçersiz) ve kapsama oranı hesabı (`31/31 — %100`)
 - [x] **2. Hafta:** 2 değerli ve 3 değerli BVA değerleri + farkın örnekle açıklaması
 - [x] **2. Hafta:** İki farklı kural grubu için karar tablosu (tam tablo + sadeleştirme + gerekçeler)
-- [x] **2. Hafta:** Tüm `TD-01` – `TD-87` test durumlarını hazırlayıp `rapor/oguzhan_2_hafta_kara_kutu.pdf` olarak eklemek
+- [x] **2. Hafta:** Tüm `TD-01` – `TD-87` test durumlarını hazırlayıp `rapor/oguzhan_2_hafta_kara_kutu.pdf` / `.md` olarak eklemek
+- [x] **3. Hafta:** Bulunan 5 hatanın kara kutu teknikleriyle eşleştirilmesi, doğrulama ve maskeleme analizi (`rapor/oguzhan_3_hafta_hata_eslestirme_ve_dogrulama.pdf` / `.md`)
 
 ### R. Talha Sarıca — Beyaz Kutu ve Otomasyon Sorumlusu
 - [ ] **3. Hafta:** Oğuzhan'ın `TD-xx` tablosuna göre `tests/test_not_hesaplama.py` dosyasını yazmak
