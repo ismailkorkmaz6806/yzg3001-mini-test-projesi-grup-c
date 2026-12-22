@@ -1,0 +1,175 @@
+﻿.F............FFFFF...F.........FF........F....F.FFF...F.F.............. [ 76%]
+.....FFFFFF....F......                                                   [100%]
+================================== FAILURES ===================================
+__________________ test_TD14_gecerli_but_final_yerine_gecer ___________________
+tests\test_not_hesaplama.py:26: in test_TD14_gecerli_but_final_yerine_gecer
+    assert harf_notu(70, 40, 85) == "CB"
+E   AssertionError: assert 'FF' == 'CB'
+E     
+E     - CB
+E     + FF
+________________ test_ep_gecersiz_girdiler[TD-15-G1-70-70--3] _________________
+tests\test_not_hesaplama.py:57: in test_ep_gecersiz_girdiler
+    with pytest.raises(ValueError):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE ValueError
+________________ test_ep_gecersiz_girdiler[TD-16-G1-70-70-110] ________________
+tests\test_not_hesaplama.py:57: in test_ep_gecersiz_girdiler
+    with pytest.raises(ValueError):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE ValueError
+_______________ test_ep_gecersiz_girdiler[TD-17-G1-70-70-60.5] ________________
+tests\test_not_hesaplama.py:57: in test_ep_gecersiz_girdiler
+    with pytest.raises(ValueError):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE ValueError
+_______________ test_ep_gecersiz_girdiler[TD-18-G1-70-70-True] ________________
+tests\test_not_hesaplama.py:57: in test_ep_gecersiz_girdiler
+    with pytest.raises(ValueError):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE ValueError
+________________ test_ep_gecersiz_girdiler[TD-19-G1-70-70-60] _________________
+tests\test_not_hesaplama.py:58: in test_ep_gecersiz_girdiler
+    harf_notu(vize, final, but)
+sistemler\not_hesaplama.py:25: in harf_notu
+    ortalama = vize * 0.40 + etkin_final * 0.60
+                             ^^^^^^^^^^^^^^^^^^
+E   TypeError: can't multiply sequence by non-int of type 'float'
+_________ test_ep_harf_notu_cikti_paylari[TD-23-G3,G5-100-50-None-CB] _________
+tests\test_not_hesaplama.py:78: in test_ep_harf_notu_cikti_paylari
+    assert harf_notu(vize, final, but) == beklenen
+E   AssertionError: assert 'FF' == 'CB'
+E     
+E     - CB
+E     + FF
+________________ test_bva_gecersiz_sinirlar[TD-41-G1-70-70--1] ________________
+tests\test_not_hesaplama.py:95: in test_bva_gecersiz_sinirlar
+    with pytest.raises(ValueError):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE ValueError
+_______________ test_bva_gecersiz_sinirlar[TD-46-G1-70-70-101] ________________
+tests\test_not_hesaplama.py:95: in test_bva_gecersiz_sinirlar
+    with pytest.raises(ValueError):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE ValueError
+_________ test_bva_gecerli_girdi_sinirlari[TD-42-G1,G2,G4-70-70-0-FF] _________
+tests\test_not_hesaplama.py:118: in test_bva_gecerli_girdi_sinirlari
+    assert harf_notu(vize, final, but) == beklenen
+E   AssertionError: assert 'CB' == 'FF'
+E     
+E     - FF
+E     + CB
+______________ test_bva_baraj_sinirlari[TD-48-G4-100-50-None-CB] ______________
+tests\test_not_hesaplama.py:135: in test_bva_baraj_sinirlari
+    assert harf_notu(vize, final, but) == beklenen
+E   AssertionError: assert 'FF' == 'CB'
+E     
+E     - CB
+E     + FF
+_____________ test_bva_baraj_sinirlari[TD-50-G2,G4-100-80-49-FF] ______________
+tests\test_not_hesaplama.py:135: in test_bva_baraj_sinirlari
+    assert harf_notu(vize, final, but) == beklenen
+E   AssertionError: assert 'CC' == 'FF'
+E     
+E     - FF
+E     + CC
+_____________ test_bva_baraj_sinirlari[TD-51-G2,G4-100-30-50-CB] ______________
+tests\test_not_hesaplama.py:135: in test_bva_baraj_sinirlari
+    assert harf_notu(vize, final, but) == beklenen
+E   AssertionError: assert 'FF' == 'CB'
+E     
+E     - CB
+E     + FF
+_____________ test_bva_baraj_sinirlari[TD-52-G2,G4-100-30-51-CB] ______________
+tests\test_not_hesaplama.py:135: in test_bva_baraj_sinirlari
+    assert harf_notu(vize, final, but) == beklenen
+E   AssertionError: assert 'FF' == 'CB'
+E     
+E     - CB
+E     + FF
+____________ test_bva_harf_gecis_sinirlari[TD-56-G5-40-50-None-FD] ____________
+tests\test_not_hesaplama.py:168: in test_bva_harf_gecis_sinirlari
+    assert harf_notu(vize, final, but) == beklenen
+E   AssertionError: assert 'FF' == 'FD'
+E     
+E     - FD
+E     + FF
+____________ test_bva_harf_gecis_sinirlari[TD-58-G5-50-50-None-DD] ____________
+tests\test_not_hesaplama.py:168: in test_bva_harf_gecis_sinirlari
+    assert harf_notu(vize, final, but) == beklenen
+E   AssertionError: assert 'FF' == 'DD'
+E     
+E     - DD
+E     + FF
+______________ test_karar_tablosu_grup1[TD-78-G2,G4-70-30-80-CB] ______________
+tests\test_not_hesaplama.py:189: in test_karar_tablosu_grup1
+    assert harf_notu(vize, final, but) == beklenen
+E   AssertionError: assert 'FF' == 'CB'
+E     
+E     - CB
+E     + FF
+______________ test_karar_tablosu_grup1[TD-79-G2,G4-80-90-40-FF] ______________
+tests\test_not_hesaplama.py:189: in test_karar_tablosu_grup1
+    assert harf_notu(vize, final, but) == beklenen
+E   AssertionError: assert 'DC' == 'FF'
+E     
+E     - FF
+E     + DC
+_____________ test_karar_tablosu_grup2[TD-80-G3,G5-84-85-None-BA] _____________
+tests\test_not_hesaplama.py:208: in test_karar_tablosu_grup2
+    assert harf_notu(vize, final, but) == beklenen
+E   AssertionError: assert 'BB' == 'BA'
+E     
+E     - BA
+E     + BB
+_____________ test_karar_tablosu_grup2[TD-81-G3,G5-89-90-None-AA] _____________
+tests\test_not_hesaplama.py:208: in test_karar_tablosu_grup2
+    assert harf_notu(vize, final, but) == beklenen
+E   AssertionError: assert 'BA' == 'AA'
+E     
+E     - AA
+E     + BA
+_____________ test_karar_tablosu_grup2[TD-82-G3,G5-49-50-None-DD] _____________
+tests\test_not_hesaplama.py:208: in test_karar_tablosu_grup2
+    assert harf_notu(vize, final, but) == beklenen
+E   AssertionError: assert 'FF' == 'DD'
+E     
+E     - DD
+E     + FF
+_____________ test_karar_tablosu_grup2[TD-83-G3,G5-29-55-None-FD] _____________
+tests\test_not_hesaplama.py:208: in test_karar_tablosu_grup2
+    assert harf_notu(vize, final, but) == beklenen
+E   AssertionError: assert 'FF' == 'FD'
+E     
+E     - FD
+E     + FF
+_______________ test_TD88_eksik_dal_negatif_ortalama_dongu_sonu _______________
+tests\test_not_hesaplama.py:230: in test_TD88_eksik_dal_negatif_ortalama_dongu_sonu
+    with pytest.raises(ValueError):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE ValueError
+=========================== short test summary info ===========================
+FAILED tests/test_not_hesaplama.py::test_TD14_gecerli_but_final_yerine_gecer
+FAILED tests/test_not_hesaplama.py::test_ep_gecersiz_girdiler[TD-15-G1-70-70--3]
+FAILED tests/test_not_hesaplama.py::test_ep_gecersiz_girdiler[TD-16-G1-70-70-110]
+FAILED tests/test_not_hesaplama.py::test_ep_gecersiz_girdiler[TD-17-G1-70-70-60.5]
+FAILED tests/test_not_hesaplama.py::test_ep_gecersiz_girdiler[TD-18-G1-70-70-True]
+FAILED tests/test_not_hesaplama.py::test_ep_gecersiz_girdiler[TD-19-G1-70-70-60]
+FAILED tests/test_not_hesaplama.py::test_ep_harf_notu_cikti_paylari[TD-23-G3,G5-100-50-None-CB]
+FAILED tests/test_not_hesaplama.py::test_bva_gecersiz_sinirlar[TD-41-G1-70-70--1]
+FAILED tests/test_not_hesaplama.py::test_bva_gecersiz_sinirlar[TD-46-G1-70-70-101]
+FAILED tests/test_not_hesaplama.py::test_bva_gecerli_girdi_sinirlari[TD-42-G1,G2,G4-70-70-0-FF]
+FAILED tests/test_not_hesaplama.py::test_bva_baraj_sinirlari[TD-48-G4-100-50-None-CB]
+FAILED tests/test_not_hesaplama.py::test_bva_baraj_sinirlari[TD-50-G2,G4-100-80-49-FF]
+FAILED tests/test_not_hesaplama.py::test_bva_baraj_sinirlari[TD-51-G2,G4-100-30-50-CB]
+FAILED tests/test_not_hesaplama.py::test_bva_baraj_sinirlari[TD-52-G2,G4-100-30-51-CB]
+FAILED tests/test_not_hesaplama.py::test_bva_harf_gecis_sinirlari[TD-56-G5-40-50-None-FD]
+FAILED tests/test_not_hesaplama.py::test_bva_harf_gecis_sinirlari[TD-58-G5-50-50-None-DD]
+FAILED tests/test_not_hesaplama.py::test_karar_tablosu_grup1[TD-78-G2,G4-70-30-80-CB]
+FAILED tests/test_not_hesaplama.py::test_karar_tablosu_grup1[TD-79-G2,G4-80-90-40-FF]
+FAILED tests/test_not_hesaplama.py::test_karar_tablosu_grup2[TD-80-G3,G5-84-85-None-BA]
+FAILED tests/test_not_hesaplama.py::test_karar_tablosu_grup2[TD-81-G3,G5-89-90-None-AA]
+FAILED tests/test_not_hesaplama.py::test_karar_tablosu_grup2[TD-82-G3,G5-49-50-None-DD]
+FAILED tests/test_not_hesaplama.py::test_karar_tablosu_grup2[TD-83-G3,G5-29-55-None-FD]
+FAILED tests/test_not_hesaplama.py::test_TD88_eksik_dal_negatif_ortalama_dongu_sonu
+23 failed, 71 passed in 0.22s

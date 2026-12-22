@@ -1,0 +1,732 @@
+﻿============================= test session starts =============================
+collecting ... collected 94 items
+
+tests/test_not_hesaplama.py::test_TD01_gecerli_normal_but_none PASSED    [  1%]
+tests/test_not_hesaplama.py::test_TD14_gecerli_but_final_yerine_gecer FAILED [  2%]
+tests/test_not_hesaplama.py::test_ep_gecersiz_girdiler[TD-02-G1--10-70-None] PASSED [  3%]
+tests/test_not_hesaplama.py::test_ep_gecersiz_girdiler[TD-03-G1-120-70-None] PASSED [  4%]
+tests/test_not_hesaplama.py::test_ep_gecersiz_girdiler[TD-04-G1-75.5-70-None] PASSED [  5%]
+tests/test_not_hesaplama.py::test_ep_gecersiz_girdiler[TD-05-G1-True-70-None] PASSED [  6%]
+tests/test_not_hesaplama.py::test_ep_gecersiz_girdiler[TD-06-G1-70-70-None] PASSED [  7%]
+tests/test_not_hesaplama.py::test_ep_gecersiz_girdiler[TD-07-G1-None-70-None] PASSED [  8%]
+tests/test_not_hesaplama.py::test_ep_gecersiz_girdiler[TD-08-G1-70--5-None] PASSED [  9%]
+tests/test_not_hesaplama.py::test_ep_gecersiz_girdiler[TD-09-G1-70-105-None] PASSED [ 10%]
+tests/test_not_hesaplama.py::test_ep_gecersiz_girdiler[TD-10-G1-70-80.0-None] PASSED [ 11%]
+tests/test_not_hesaplama.py::test_ep_gecersiz_girdiler[TD-11-G1-70-False-None] PASSED [ 12%]
+tests/test_not_hesaplama.py::test_ep_gecersiz_girdiler[TD-12-G1-70-80-None] PASSED [ 13%]
+tests/test_not_hesaplama.py::test_ep_gecersiz_girdiler[TD-13-G1-70-None-None] PASSED [ 14%]
+tests/test_not_hesaplama.py::test_ep_gecersiz_girdiler[TD-15-G1-70-70--3] FAILED [ 15%]
+tests/test_not_hesaplama.py::test_ep_gecersiz_girdiler[TD-16-G1-70-70-110] FAILED [ 17%]
+tests/test_not_hesaplama.py::test_ep_gecersiz_girdiler[TD-17-G1-70-70-60.5] FAILED [ 18%]
+tests/test_not_hesaplama.py::test_ep_gecersiz_girdiler[TD-18-G1-70-70-True] FAILED [ 19%]
+tests/test_not_hesaplama.py::test_ep_gecersiz_girdiler[TD-19-G1-70-70-60] FAILED [ 20%]
+tests/test_not_hesaplama.py::test_ep_harf_notu_cikti_paylari[TD-20-G5-95-95-None-AA] PASSED [ 21%]
+tests/test_not_hesaplama.py::test_ep_harf_notu_cikti_paylari[TD-21-G5-87-87-None-BA] PASSED [ 22%]
+tests/test_not_hesaplama.py::test_ep_harf_notu_cikti_paylari[TD-22-G3,G5-50-100-None-BB] PASSED [ 23%]
+tests/test_not_hesaplama.py::test_ep_harf_notu_cikti_paylari[TD-23-G3,G5-100-50-None-CB] FAILED [ 24%]
+tests/test_not_hesaplama.py::test_ep_harf_notu_cikti_paylari[TD-24-G5-65-65-None-CC] PASSED [ 25%]
+tests/test_not_hesaplama.py::test_ep_harf_notu_cikti_paylari[TD-25-G5-57-57-None-DC] PASSED [ 26%]
+tests/test_not_hesaplama.py::test_ep_harf_notu_cikti_paylari[TD-26-G5-52-52-None-DD] PASSED [ 27%]
+tests/test_not_hesaplama.py::test_ep_harf_notu_cikti_paylari[TD-27-G5-40-52-None-FD] PASSED [ 28%]
+tests/test_not_hesaplama.py::test_ep_harf_notu_cikti_paylari[TD-28-G5-20-50-None-FF] PASSED [ 29%]
+tests/test_not_hesaplama.py::test_bva_gecersiz_sinirlar[TD-29-G1--1-70-None] PASSED [ 30%]
+tests/test_not_hesaplama.py::test_bva_gecersiz_sinirlar[TD-34-G1-101-70-None] PASSED [ 31%]
+tests/test_not_hesaplama.py::test_bva_gecersiz_sinirlar[TD-35-G1-70--1-None] PASSED [ 32%]
+tests/test_not_hesaplama.py::test_bva_gecersiz_sinirlar[TD-40-G1-70-101-None] PASSED [ 34%]
+tests/test_not_hesaplama.py::test_bva_gecersiz_sinirlar[TD-41-G1-70-70--1] FAILED [ 35%]
+tests/test_not_hesaplama.py::test_bva_gecersiz_sinirlar[TD-46-G1-70-70-101] FAILED [ 36%]
+tests/test_not_hesaplama.py::test_bva_gecerli_girdi_sinirlari[TD-30-G1-0-70-None-FF] PASSED [ 37%]
+tests/test_not_hesaplama.py::test_bva_gecerli_girdi_sinirlari[TD-31-G1-1-70-None-FF] PASSED [ 38%]
+tests/test_not_hesaplama.py::test_bva_gecerli_girdi_sinirlari[TD-32-G1-99-70-None-BB] PASSED [ 39%]
+tests/test_not_hesaplama.py::test_bva_gecerli_girdi_sinirlari[TD-33-G1-100-70-None-BB] PASSED [ 40%]
+tests/test_not_hesaplama.py::test_bva_gecerli_girdi_sinirlari[TD-36-G1,G4-70-0-None-FF] PASSED [ 41%]
+tests/test_not_hesaplama.py::test_bva_gecerli_girdi_sinirlari[TD-37-G1,G4-70-1-None-FF] PASSED [ 42%]
+tests/test_not_hesaplama.py::test_bva_gecerli_girdi_sinirlari[TD-38-G1-70-99-None-BA] PASSED [ 43%]
+tests/test_not_hesaplama.py::test_bva_gecerli_girdi_sinirlari[TD-39-G1-70-100-None-BA] PASSED [ 44%]
+tests/test_not_hesaplama.py::test_bva_gecerli_girdi_sinirlari[TD-42-G1,G2,G4-70-70-0-FF] FAILED [ 45%]
+tests/test_not_hesaplama.py::test_bva_gecerli_girdi_sinirlari[TD-43-G1,G2,G4-70-70-1-FF] PASSED [ 46%]
+tests/test_not_hesaplama.py::test_bva_gecerli_girdi_sinirlari[TD-44-G1,G2-70-70-99-BA] PASSED [ 47%]
+tests/test_not_hesaplama.py::test_bva_gecerli_girdi_sinirlari[TD-45-G1,G2-70-70-100-BA] PASSED [ 48%]
+tests/test_not_hesaplama.py::test_bva_baraj_sinirlari[TD-47-G4-100-49-None-FF] PASSED [ 50%]
+tests/test_not_hesaplama.py::test_bva_baraj_sinirlari[TD-48-G4-100-50-None-CB] FAILED [ 51%]
+tests/test_not_hesaplama.py::test_bva_baraj_sinirlari[TD-49-G4-100-51-None-CB] PASSED [ 52%]
+tests/test_not_hesaplama.py::test_bva_baraj_sinirlari[TD-50-G2,G4-100-80-49-FF] FAILED [ 53%]
+tests/test_not_hesaplama.py::test_bva_baraj_sinirlari[TD-51-G2,G4-100-30-50-CB] FAILED [ 54%]
+tests/test_not_hesaplama.py::test_bva_baraj_sinirlari[TD-52-G2,G4-100-30-51-CB] FAILED [ 55%]
+tests/test_not_hesaplama.py::test_bva_harf_gecis_sinirlari[TD-53-G5-31-51-None-FF] PASSED [ 56%]
+tests/test_not_hesaplama.py::test_bva_harf_gecis_sinirlari[TD-54-G5-35-50-None-FF] PASSED [ 57%]
+tests/test_not_hesaplama.py::test_bva_harf_gecis_sinirlari[TD-55-G5-36-51-None-FD] PASSED [ 58%]
+tests/test_not_hesaplama.py::test_bva_harf_gecis_sinirlari[TD-56-G5-40-50-None-FD] FAILED [ 59%]
+tests/test_not_hesaplama.py::test_bva_harf_gecis_sinirlari[TD-57-G5-46-51-None-FD] PASSED [ 60%]
+tests/test_not_hesaplama.py::test_bva_harf_gecis_sinirlari[TD-58-G5-50-50-None-DD] FAILED [ 61%]
+tests/test_not_hesaplama.py::test_bva_harf_gecis_sinirlari[TD-59-G5-51-51-None-DD] PASSED [ 62%]
+tests/test_not_hesaplama.py::test_bva_harf_gecis_sinirlari[TD-60-G5-54-54-None-DD] PASSED [ 63%]
+tests/test_not_hesaplama.py::test_bva_harf_gecis_sinirlari[TD-61-G5-55-55-None-DC] PASSED [ 64%]
+tests/test_not_hesaplama.py::test_bva_harf_gecis_sinirlari[TD-62-G5-59-59-None-DC] PASSED [ 65%]
+tests/test_not_hesaplama.py::test_bva_harf_gecis_sinirlari[TD-63-G5-60-60-None-CC] PASSED [ 67%]
+tests/test_not_hesaplama.py::test_bva_harf_gecis_sinirlari[TD-64-G5-69-69-None-CC] PASSED [ 68%]
+tests/test_not_hesaplama.py::test_bva_harf_gecis_sinirlari[TD-65-G5-70-70-None-CB] PASSED [ 69%]
+tests/test_not_hesaplama.py::test_bva_harf_gecis_sinirlari[TD-66-G5-79-79-None-CB] PASSED [ 70%]
+tests/test_not_hesaplama.py::test_bva_harf_gecis_sinirlari[TD-67-G5-80-80-None-BB] PASSED [ 71%]
+tests/test_not_hesaplama.py::test_bva_harf_gecis_sinirlari[TD-68-G5-84-84-None-BB] PASSED [ 72%]
+tests/test_not_hesaplama.py::test_bva_harf_gecis_sinirlari[TD-69-G5-85-85-None-BA] PASSED [ 73%]
+tests/test_not_hesaplama.py::test_bva_harf_gecis_sinirlari[TD-70-G5-89-89-None-BA] PASSED [ 74%]
+tests/test_not_hesaplama.py::test_bva_harf_gecis_sinirlari[TD-71-G5-90-90-None-AA] PASSED [ 75%]
+tests/test_not_hesaplama.py::test_bva_harf_gecis_sinirlari[TD-72-G5-91-91-None-AA] PASSED [ 76%]
+tests/test_not_hesaplama.py::test_bva_harf_gecis_sinirlari[TD-73-G5-99-99-None-AA] PASSED [ 77%]
+tests/test_not_hesaplama.py::test_bva_harf_gecis_sinirlari[TD-74-G5-100-100-None-AA] PASSED [ 78%]
+tests/test_not_hesaplama.py::test_TD75_karar_tablosu_k1_r1_but_gecerli_final_gecersiz PASSED [ 79%]
+tests/test_not_hesaplama.py::test_karar_tablosu_grup1[TD-76-G2,G4-60-70-None-CC] PASSED [ 80%]
+tests/test_not_hesaplama.py::test_karar_tablosu_grup1[TD-77-G2,G4-90-45-None-FF] PASSED [ 81%]
+tests/test_not_hesaplama.py::test_karar_tablosu_grup1[TD-78-G2,G4-70-30-80-CB] FAILED [ 82%]
+tests/test_not_hesaplama.py::test_karar_tablosu_grup1[TD-79-G2,G4-80-90-40-FF] FAILED [ 84%]
+tests/test_not_hesaplama.py::test_karar_tablosu_grup2[TD-80-G3,G5-84-85-None-BA] FAILED [ 85%]
+tests/test_not_hesaplama.py::test_karar_tablosu_grup2[TD-81-G3,G5-89-90-None-AA] FAILED [ 86%]
+tests/test_not_hesaplama.py::test_karar_tablosu_grup2[TD-82-G3,G5-49-50-None-DD] FAILED [ 87%]
+tests/test_not_hesaplama.py::test_karar_tablosu_grup2[TD-83-G3,G5-29-55-None-FD] FAILED [ 88%]
+tests/test_not_hesaplama.py::test_karar_tablosu_grup2[TD-84-G3,G5-82-83-None-BB] PASSED [ 89%]
+tests/test_not_hesaplama.py::test_karar_tablosu_grup2[TD-85-G3,G5-34-50-None-FF] PASSED [ 90%]
+tests/test_not_hesaplama.py::test_karar_tablosu_grup2[TD-86-G3,G5-85-84-None-BB] PASSED [ 91%]
+tests/test_not_hesaplama.py::test_karar_tablosu_grup2[TD-87-G3,G5-36-50-None-FF] PASSED [ 92%]
+tests/test_not_hesaplama.py::test_TD88_eksik_dal_negatif_ortalama_dongu_sonu FAILED [ 93%]
+tests/test_ornek.py::test_TD01_indirimsiz PASSED                         [ 94%]
+tests/test_ornek.py::test_gecerli_oranlar[TD-02-1-99.0] PASSED           [ 95%]
+tests/test_ornek.py::test_gecerli_oranlar[TD-03-49-51.0] PASSED          [ 96%]
+tests/test_ornek.py::test_gecerli_oranlar[TD-04-50-50.0] PASSED          [ 97%]
+tests/test_ornek.py::test_gecersiz_oranlar[TD-05--1] PASSED              [ 98%]
+tests/test_ornek.py::test_gecersiz_oranlar[TD-06-51] PASSED              [100%]
+
+================================== FAILURES ===================================
+__________________ test_TD14_gecerli_but_final_yerine_gecer ___________________
+
+    def test_TD14_gecerli_but_final_yerine_gecer():
+        """TD-14 / G1, G2 (TK-01, TK-05): but verildiğinde (70, 40, 85) -> 79,0 -> 'CB'."""
+>       assert harf_notu(70, 40, 85) == "CB"
+E       AssertionError: assert 'FF' == 'CB'
+E         
+E         - CB
+E         + FF
+
+tests\test_not_hesaplama.py:26: AssertionError
+________________ test_ep_gecersiz_girdiler[TD-15-G1-70-70--3] _________________
+
+td = 'TD-15', gereksinim = 'G1', vize = 70, final = 70, but = -3
+
+    @pytest.mark.parametrize("td, gereksinim, vize, final, but", [
+        # TD-02..TD-07 / G1: vize için geçersiz denklik payları
+        ("TD-02", "G1", -10, 70, None),    # TD-02 / G1 (TK-02): vize < 0
+        ("TD-03", "G1", 120, 70, None),    # TD-03 / G1 (TK-02): vize > 100
+        ("TD-04", "G1", 75.5, 70, None),   # TD-04 / G1 (TK-03): vize float
+        ("TD-05", "G1", True, 70, None),   # TD-05 / G1 (TK-03, B3): vize bool
+        ("TD-06", "G1", "70", 70, None),   # TD-06 / G1 (TK-03, B6): vize str
+        ("TD-07", "G1", None, 70, None),   # TD-07 / G1 (TK-03, B6): vize None
+        # TD-08..TD-13 / G1: final için geçersiz denklik payları
+        ("TD-08", "G1", 70, -5, None),     # TD-08 / G1 (TK-02): final < 0
+        ("TD-09", "G1", 70, 105, None),    # TD-09 / G1 (TK-02): final > 100
+        ("TD-10", "G1", 70, 80.0, None),   # TD-10 / G1 (TK-03, B3): final float
+        ("TD-11", "G1", 70, False, None),  # TD-11 / G1 (TK-03, B3): final bool
+        ("TD-12", "G1", 70, "80", None),   # TD-12 / G1 (TK-03, B6): final str
+        ("TD-13", "G1", 70, None, None),   # TD-13 / G1 (TK-03, B6): final None
+        # TD-15..TD-19 / G1: but için geçersiz denklik payları
+        ("TD-15", "G1", 70, 70, -3),       # TD-15 / G1 (TK-02): but < 0
+        ("TD-16", "G1", 70, 70, 110),      # TD-16 / G1 (TK-02): but > 100
+        ("TD-17", "G1", 70, 70, 60.5),     # TD-17 / G1 (TK-03, B3): but float
+        ("TD-18", "G1", 70, 70, True),     # TD-18 / G1 (TK-03, B3): but bool
+        ("TD-19", "G1", 70, 70, "60"),     # TD-19 / G1 (TK-03, B6): but str
+    ])
+    def test_ep_gecersiz_girdiler(td, gereksinim, vize, final, but):
+        """TD-02..TD-13, TD-15..TD-19 / G1 (TK-02, TK-03): Geçersiz girdilerde ValueError."""
+>       with pytest.raises(ValueError):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE ValueError
+
+tests\test_not_hesaplama.py:57: Failed
+________________ test_ep_gecersiz_girdiler[TD-16-G1-70-70-110] ________________
+
+td = 'TD-16', gereksinim = 'G1', vize = 70, final = 70, but = 110
+
+    @pytest.mark.parametrize("td, gereksinim, vize, final, but", [
+        # TD-02..TD-07 / G1: vize için geçersiz denklik payları
+        ("TD-02", "G1", -10, 70, None),    # TD-02 / G1 (TK-02): vize < 0
+        ("TD-03", "G1", 120, 70, None),    # TD-03 / G1 (TK-02): vize > 100
+        ("TD-04", "G1", 75.5, 70, None),   # TD-04 / G1 (TK-03): vize float
+        ("TD-05", "G1", True, 70, None),   # TD-05 / G1 (TK-03, B3): vize bool
+        ("TD-06", "G1", "70", 70, None),   # TD-06 / G1 (TK-03, B6): vize str
+        ("TD-07", "G1", None, 70, None),   # TD-07 / G1 (TK-03, B6): vize None
+        # TD-08..TD-13 / G1: final için geçersiz denklik payları
+        ("TD-08", "G1", 70, -5, None),     # TD-08 / G1 (TK-02): final < 0
+        ("TD-09", "G1", 70, 105, None),    # TD-09 / G1 (TK-02): final > 100
+        ("TD-10", "G1", 70, 80.0, None),   # TD-10 / G1 (TK-03, B3): final float
+        ("TD-11", "G1", 70, False, None),  # TD-11 / G1 (TK-03, B3): final bool
+        ("TD-12", "G1", 70, "80", None),   # TD-12 / G1 (TK-03, B6): final str
+        ("TD-13", "G1", 70, None, None),   # TD-13 / G1 (TK-03, B6): final None
+        # TD-15..TD-19 / G1: but için geçersiz denklik payları
+        ("TD-15", "G1", 70, 70, -3),       # TD-15 / G1 (TK-02): but < 0
+        ("TD-16", "G1", 70, 70, 110),      # TD-16 / G1 (TK-02): but > 100
+        ("TD-17", "G1", 70, 70, 60.5),     # TD-17 / G1 (TK-03, B3): but float
+        ("TD-18", "G1", 70, 70, True),     # TD-18 / G1 (TK-03, B3): but bool
+        ("TD-19", "G1", 70, 70, "60"),     # TD-19 / G1 (TK-03, B6): but str
+    ])
+    def test_ep_gecersiz_girdiler(td, gereksinim, vize, final, but):
+        """TD-02..TD-13, TD-15..TD-19 / G1 (TK-02, TK-03): Geçersiz girdilerde ValueError."""
+>       with pytest.raises(ValueError):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE ValueError
+
+tests\test_not_hesaplama.py:57: Failed
+_______________ test_ep_gecersiz_girdiler[TD-17-G1-70-70-60.5] ________________
+
+td = 'TD-17', gereksinim = 'G1', vize = 70, final = 70, but = 60.5
+
+    @pytest.mark.parametrize("td, gereksinim, vize, final, but", [
+        # TD-02..TD-07 / G1: vize için geçersiz denklik payları
+        ("TD-02", "G1", -10, 70, None),    # TD-02 / G1 (TK-02): vize < 0
+        ("TD-03", "G1", 120, 70, None),    # TD-03 / G1 (TK-02): vize > 100
+        ("TD-04", "G1", 75.5, 70, None),   # TD-04 / G1 (TK-03): vize float
+        ("TD-05", "G1", True, 70, None),   # TD-05 / G1 (TK-03, B3): vize bool
+        ("TD-06", "G1", "70", 70, None),   # TD-06 / G1 (TK-03, B6): vize str
+        ("TD-07", "G1", None, 70, None),   # TD-07 / G1 (TK-03, B6): vize None
+        # TD-08..TD-13 / G1: final için geçersiz denklik payları
+        ("TD-08", "G1", 70, -5, None),     # TD-08 / G1 (TK-02): final < 0
+        ("TD-09", "G1", 70, 105, None),    # TD-09 / G1 (TK-02): final > 100
+        ("TD-10", "G1", 70, 80.0, None),   # TD-10 / G1 (TK-03, B3): final float
+        ("TD-11", "G1", 70, False, None),  # TD-11 / G1 (TK-03, B3): final bool
+        ("TD-12", "G1", 70, "80", None),   # TD-12 / G1 (TK-03, B6): final str
+        ("TD-13", "G1", 70, None, None),   # TD-13 / G1 (TK-03, B6): final None
+        # TD-15..TD-19 / G1: but için geçersiz denklik payları
+        ("TD-15", "G1", 70, 70, -3),       # TD-15 / G1 (TK-02): but < 0
+        ("TD-16", "G1", 70, 70, 110),      # TD-16 / G1 (TK-02): but > 100
+        ("TD-17", "G1", 70, 70, 60.5),     # TD-17 / G1 (TK-03, B3): but float
+        ("TD-18", "G1", 70, 70, True),     # TD-18 / G1 (TK-03, B3): but bool
+        ("TD-19", "G1", 70, 70, "60"),     # TD-19 / G1 (TK-03, B6): but str
+    ])
+    def test_ep_gecersiz_girdiler(td, gereksinim, vize, final, but):
+        """TD-02..TD-13, TD-15..TD-19 / G1 (TK-02, TK-03): Geçersiz girdilerde ValueError."""
+>       with pytest.raises(ValueError):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE ValueError
+
+tests\test_not_hesaplama.py:57: Failed
+_______________ test_ep_gecersiz_girdiler[TD-18-G1-70-70-True] ________________
+
+td = 'TD-18', gereksinim = 'G1', vize = 70, final = 70, but = True
+
+    @pytest.mark.parametrize("td, gereksinim, vize, final, but", [
+        # TD-02..TD-07 / G1: vize için geçersiz denklik payları
+        ("TD-02", "G1", -10, 70, None),    # TD-02 / G1 (TK-02): vize < 0
+        ("TD-03", "G1", 120, 70, None),    # TD-03 / G1 (TK-02): vize > 100
+        ("TD-04", "G1", 75.5, 70, None),   # TD-04 / G1 (TK-03): vize float
+        ("TD-05", "G1", True, 70, None),   # TD-05 / G1 (TK-03, B3): vize bool
+        ("TD-06", "G1", "70", 70, None),   # TD-06 / G1 (TK-03, B6): vize str
+        ("TD-07", "G1", None, 70, None),   # TD-07 / G1 (TK-03, B6): vize None
+        # TD-08..TD-13 / G1: final için geçersiz denklik payları
+        ("TD-08", "G1", 70, -5, None),     # TD-08 / G1 (TK-02): final < 0
+        ("TD-09", "G1", 70, 105, None),    # TD-09 / G1 (TK-02): final > 100
+        ("TD-10", "G1", 70, 80.0, None),   # TD-10 / G1 (TK-03, B3): final float
+        ("TD-11", "G1", 70, False, None),  # TD-11 / G1 (TK-03, B3): final bool
+        ("TD-12", "G1", 70, "80", None),   # TD-12 / G1 (TK-03, B6): final str
+        ("TD-13", "G1", 70, None, None),   # TD-13 / G1 (TK-03, B6): final None
+        # TD-15..TD-19 / G1: but için geçersiz denklik payları
+        ("TD-15", "G1", 70, 70, -3),       # TD-15 / G1 (TK-02): but < 0
+        ("TD-16", "G1", 70, 70, 110),      # TD-16 / G1 (TK-02): but > 100
+        ("TD-17", "G1", 70, 70, 60.5),     # TD-17 / G1 (TK-03, B3): but float
+        ("TD-18", "G1", 70, 70, True),     # TD-18 / G1 (TK-03, B3): but bool
+        ("TD-19", "G1", 70, 70, "60"),     # TD-19 / G1 (TK-03, B6): but str
+    ])
+    def test_ep_gecersiz_girdiler(td, gereksinim, vize, final, but):
+        """TD-02..TD-13, TD-15..TD-19 / G1 (TK-02, TK-03): Geçersiz girdilerde ValueError."""
+>       with pytest.raises(ValueError):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE ValueError
+
+tests\test_not_hesaplama.py:57: Failed
+________________ test_ep_gecersiz_girdiler[TD-19-G1-70-70-60] _________________
+
+td = 'TD-19', gereksinim = 'G1', vize = 70, final = 70, but = '60'
+
+    @pytest.mark.parametrize("td, gereksinim, vize, final, but", [
+        # TD-02..TD-07 / G1: vize için geçersiz denklik payları
+        ("TD-02", "G1", -10, 70, None),    # TD-02 / G1 (TK-02): vize < 0
+        ("TD-03", "G1", 120, 70, None),    # TD-03 / G1 (TK-02): vize > 100
+        ("TD-04", "G1", 75.5, 70, None),   # TD-04 / G1 (TK-03): vize float
+        ("TD-05", "G1", True, 70, None),   # TD-05 / G1 (TK-03, B3): vize bool
+        ("TD-06", "G1", "70", 70, None),   # TD-06 / G1 (TK-03, B6): vize str
+        ("TD-07", "G1", None, 70, None),   # TD-07 / G1 (TK-03, B6): vize None
+        # TD-08..TD-13 / G1: final için geçersiz denklik payları
+        ("TD-08", "G1", 70, -5, None),     # TD-08 / G1 (TK-02): final < 0
+        ("TD-09", "G1", 70, 105, None),    # TD-09 / G1 (TK-02): final > 100
+        ("TD-10", "G1", 70, 80.0, None),   # TD-10 / G1 (TK-03, B3): final float
+        ("TD-11", "G1", 70, False, None),  # TD-11 / G1 (TK-03, B3): final bool
+        ("TD-12", "G1", 70, "80", None),   # TD-12 / G1 (TK-03, B6): final str
+        ("TD-13", "G1", 70, None, None),   # TD-13 / G1 (TK-03, B6): final None
+        # TD-15..TD-19 / G1: but için geçersiz denklik payları
+        ("TD-15", "G1", 70, 70, -3),       # TD-15 / G1 (TK-02): but < 0
+        ("TD-16", "G1", 70, 70, 110),      # TD-16 / G1 (TK-02): but > 100
+        ("TD-17", "G1", 70, 70, 60.5),     # TD-17 / G1 (TK-03, B3): but float
+        ("TD-18", "G1", 70, 70, True),     # TD-18 / G1 (TK-03, B3): but bool
+        ("TD-19", "G1", 70, 70, "60"),     # TD-19 / G1 (TK-03, B6): but str
+    ])
+    def test_ep_gecersiz_girdiler(td, gereksinim, vize, final, but):
+        """TD-02..TD-13, TD-15..TD-19 / G1 (TK-02, TK-03): Geçersiz girdilerde ValueError."""
+        with pytest.raises(ValueError):
+>           harf_notu(vize, final, but)
+
+tests\test_not_hesaplama.py:58: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+vize = 70, final = 70, but = '60'
+
+    def harf_notu(vize, final, but=None):
+        _not_dogrula(vize, "Vize")
+        _not_dogrula(final, "Final")
+    
+        if final <= BARAJ:
+            return "FF"
+    
+        etkin_final = but if but else final
+>       ortalama = vize * 0.40 + etkin_final * 0.60
+                                 ^^^^^^^^^^^^^^^^^^
+E       TypeError: can't multiply sequence by non-int of type 'float'
+
+sistemler\not_hesaplama.py:25: TypeError
+_________ test_ep_harf_notu_cikti_paylari[TD-23-G3,G5-100-50-None-CB] _________
+
+td = 'TD-23', gereksinim = 'G3,G5', vize = 100, final = 50, but = None
+beklenen = 'CB'
+
+    @pytest.mark.parametrize("td, gereksinim, vize, final, but, beklenen", [
+        ("TD-20", "G5", 95, 95, None, "AA"),     # TD-20 / G5 (TK-10): ort. 95 -> AA
+        ("TD-21", "G5", 87, 87, None, "BA"),     # TD-21 / G5 (TK-10): ort. 87 -> BA
+        ("TD-22", "G3,G5", 50, 100, None, "BB"), # TD-22 / G3, G5 (TK-06, TK-10): asimetrik 20+60=80 -> BB
+        ("TD-23", "G3,G5", 100, 50, None, "CB"), # TD-23 / G3, G5 (TK-06, TK-10): asimetrik 40+30=70 -> CB
+        ("TD-24", "G5", 65, 65, None, "CC"),     # TD-24 / G5 (TK-10): ort. 65 -> CC
+        ("TD-25", "G5", 57, 57, None, "DC"),     # TD-25 / G5 (TK-10): ort. 57 -> DC
+        ("TD-26", "G5", 52, 52, None, "DD"),     # TD-26 / G5 (TK-10): ort. 52 -> DD
+        ("TD-27", "G5", 40, 52, None, "FD"),     # TD-27 / G5 (TK-10): 47,2 -> 47 -> FD
+        ("TD-28", "G5", 20, 50, None, "FF"),     # TD-28 / G5 (TK-10): 8+30=38 -> FF
+    ])
+    def test_ep_harf_notu_cikti_paylari(td, gereksinim, vize, final, but, beklenen):
+        """TD-20..TD-28 / G3, G5 (TK-06, TK-10): 9 harf notu çıktı payı ve ağırlık kontrolü."""
+>       assert harf_notu(vize, final, but) == beklenen
+E       AssertionError: assert 'FF' == 'CB'
+E         
+E         - CB
+E         + FF
+
+tests\test_not_hesaplama.py:78: AssertionError
+________________ test_bva_gecersiz_sinirlar[TD-41-G1-70-70--1] ________________
+
+td = 'TD-41', gereksinim = 'G1', vize = 70, final = 70, but = -1
+
+    @pytest.mark.parametrize("td, gereksinim, vize, final, but", [
+        ("TD-29", "G1", -1, 70, None),   # TD-29 / G1 (TK-02): vize alt sınır dışı (-1)
+        ("TD-34", "G1", 101, 70, None),  # TD-34 / G1 (TK-02): vize üst sınır dışı (101)
+        ("TD-35", "G1", 70, -1, None),   # TD-35 / G1 (TK-02): final alt sınır dışı (-1)
+        ("TD-40", "G1", 70, 101, None),  # TD-40 / G1 (TK-02): final üst sınır dışı (101)
+        ("TD-41", "G1", 70, 70, -1),     # TD-41 / G1 (TK-02): but alt sınır dışı (-1)
+        ("TD-46", "G1", 70, 70, 101),    # TD-46 / G1 (TK-02): but üst sınır dışı (101)
+    ])
+    def test_bva_gecersiz_sinirlar(td, gereksinim, vize, final, but):
+        """TD-29, TD-34, TD-35, TD-40, TD-41, TD-46 / G1 (TK-02): Sınır dışı girdilerde ValueError."""
+>       with pytest.raises(ValueError):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE ValueError
+
+tests\test_not_hesaplama.py:95: Failed
+_______________ test_bva_gecersiz_sinirlar[TD-46-G1-70-70-101] ________________
+
+td = 'TD-46', gereksinim = 'G1', vize = 70, final = 70, but = 101
+
+    @pytest.mark.parametrize("td, gereksinim, vize, final, but", [
+        ("TD-29", "G1", -1, 70, None),   # TD-29 / G1 (TK-02): vize alt sınır dışı (-1)
+        ("TD-34", "G1", 101, 70, None),  # TD-34 / G1 (TK-02): vize üst sınır dışı (101)
+        ("TD-35", "G1", 70, -1, None),   # TD-35 / G1 (TK-02): final alt sınır dışı (-1)
+        ("TD-40", "G1", 70, 101, None),  # TD-40 / G1 (TK-02): final üst sınır dışı (101)
+        ("TD-41", "G1", 70, 70, -1),     # TD-41 / G1 (TK-02): but alt sınır dışı (-1)
+        ("TD-46", "G1", 70, 70, 101),    # TD-46 / G1 (TK-02): but üst sınır dışı (101)
+    ])
+    def test_bva_gecersiz_sinirlar(td, gereksinim, vize, final, but):
+        """TD-29, TD-34, TD-35, TD-40, TD-41, TD-46 / G1 (TK-02): Sınır dışı girdilerde ValueError."""
+>       with pytest.raises(ValueError):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE ValueError
+
+tests\test_not_hesaplama.py:95: Failed
+_________ test_bva_gecerli_girdi_sinirlari[TD-42-G1,G2,G4-70-70-0-FF] _________
+
+td = 'TD-42', gereksinim = 'G1,G2,G4', vize = 70, final = 70, but = 0
+beklenen = 'FF'
+
+    @pytest.mark.parametrize("td, gereksinim, vize, final, but, beklenen", [
+        # vize geçerlilik sınırları (0, 1, 99, 100)
+        ("TD-30", "G1", 0, 70, None, "FF"),       # TD-30 / G1 (TK-01): vize alt sınır (0), 42,0 -> 42
+        ("TD-31", "G1", 1, 70, None, "FF"),       # TD-31 / G1 (TK-01): vize alt iç komşu (1), 42,4 -> 42
+        ("TD-32", "G1", 99, 70, None, "BB"),      # TD-32 / G1 (TK-01): vize üst iç komşu (99), 81,6 -> 82
+        ("TD-33", "G1", 100, 70, None, "BB"),     # TD-33 / G1 (TK-01): vize üst sınır (100), 82,0 -> 82
+        # final geçerlilik sınırları (0, 1, 99, 100)
+        ("TD-36", "G1,G4", 70, 0, None, "FF"),    # TD-36 / G1, G4 (TK-01, TK-08): final alt sınır (0)
+        ("TD-37", "G1,G4", 70, 1, None, "FF"),    # TD-37 / G1, G4 (TK-01, TK-08): final alt iç komşu (1)
+        ("TD-38", "G1", 70, 99, None, "BA"),      # TD-38 / G1 (TK-01): final üst iç komşu (99), 87,4 -> 87
+        ("TD-39", "G1", 70, 100, None, "BA"),     # TD-39 / G1 (TK-01): final üst sınır (100), 88,0 -> 88
+        # but geçerlilik sınırları (0, 1, 99, 100)
+        ("TD-42", "G1,G2,G4", 70, 70, 0, "FF"),   # TD-42 / G1, G2, G4 (TK-01, TK-05, TK-08, B2): but=0 falsy
+        ("TD-43", "G1,G2,G4", 70, 70, 1, "FF"),   # TD-43 / G1, G2, G4 (TK-01, TK-05, TK-08): but alt iç komşu (1)
+        ("TD-44", "G1,G2", 70, 70, 99, "BA"),     # TD-44 / G1, G2 (TK-01, TK-05): but üst iç komşu (99), 87,4 -> 87
+        ("TD-45", "G1,G2", 70, 70, 100, "BA"),    # TD-45 / G1, G2 (TK-01, TK-05): but üst sınır (100), 88,0 -> 88
+    ])
+    def test_bva_gecerli_girdi_sinirlari(td, gereksinim, vize, final, but, beklenen):
+        """TD-30..TD-33, TD-36..TD-39, TD-42..TD-45 / G1, G2, G4: 2 ve 3 değerli girdi sınırları."""
+>       assert harf_notu(vize, final, but) == beklenen
+E       AssertionError: assert 'CB' == 'FF'
+E         
+E         - FF
+E         + CB
+
+tests\test_not_hesaplama.py:118: AssertionError
+______________ test_bva_baraj_sinirlari[TD-48-G4-100-50-None-CB] ______________
+
+td = 'TD-48', gereksinim = 'G4', vize = 100, final = 50, but = None
+beklenen = 'CB'
+
+    @pytest.mark.parametrize("td, gereksinim, vize, final, but, beklenen", [
+        ("TD-47", "G4", 100, 49, None, "FF"),     # TD-47 / G4 (TK-08): final=49 baraj altı
+        ("TD-48", "G4", 100, 50, None, "CB"),     # TD-48 / G4 (TK-09, B5): final=50 barajı geçer, ort. 70
+        ("TD-49", "G4", 100, 51, None, "CB"),     # TD-49 / G4 (TK-09): final=51 baraj üst komşu, 70,6 -> 71
+        ("TD-50", "G2,G4", 100, 80, 49, "FF"),    # TD-50 / G2, G4 (TK-05, TK-08): but=49 baraj altı
+        ("TD-51", "G2,G4", 100, 30, 50, "CB"),    # TD-51 / G2, G4 (TK-05, TK-09): but=50 barajı geçer, ort. 70
+        ("TD-52", "G2,G4", 100, 30, 51, "CB"),    # TD-52 / G2, G4 (TK-05, TK-09): but=51 baraj üst komşu, 70,6 -> 71
+    ])
+    def test_bva_baraj_sinirlari(td, gereksinim, vize, final, but, beklenen):
+        """TD-47..TD-52 / G2, G4 (TK-05, TK-08, TK-09): Baraj sınırı (49, 50, 51) testleri."""
+>       assert harf_notu(vize, final, but) == beklenen
+E       AssertionError: assert 'FF' == 'CB'
+E         
+E         - CB
+E         + FF
+
+tests\test_not_hesaplama.py:135: AssertionError
+_____________ test_bva_baraj_sinirlari[TD-50-G2,G4-100-80-49-FF] ______________
+
+td = 'TD-50', gereksinim = 'G2,G4', vize = 100, final = 80, but = 49
+beklenen = 'FF'
+
+    @pytest.mark.parametrize("td, gereksinim, vize, final, but, beklenen", [
+        ("TD-47", "G4", 100, 49, None, "FF"),     # TD-47 / G4 (TK-08): final=49 baraj altı
+        ("TD-48", "G4", 100, 50, None, "CB"),     # TD-48 / G4 (TK-09, B5): final=50 barajı geçer, ort. 70
+        ("TD-49", "G4", 100, 51, None, "CB"),     # TD-49 / G4 (TK-09): final=51 baraj üst komşu, 70,6 -> 71
+        ("TD-50", "G2,G4", 100, 80, 49, "FF"),    # TD-50 / G2, G4 (TK-05, TK-08): but=49 baraj altı
+        ("TD-51", "G2,G4", 100, 30, 50, "CB"),    # TD-51 / G2, G4 (TK-05, TK-09): but=50 barajı geçer, ort. 70
+        ("TD-52", "G2,G4", 100, 30, 51, "CB"),    # TD-52 / G2, G4 (TK-05, TK-09): but=51 baraj üst komşu, 70,6 -> 71
+    ])
+    def test_bva_baraj_sinirlari(td, gereksinim, vize, final, but, beklenen):
+        """TD-47..TD-52 / G2, G4 (TK-05, TK-08, TK-09): Baraj sınırı (49, 50, 51) testleri."""
+>       assert harf_notu(vize, final, but) == beklenen
+E       AssertionError: assert 'CC' == 'FF'
+E         
+E         - FF
+E         + CC
+
+tests\test_not_hesaplama.py:135: AssertionError
+_____________ test_bva_baraj_sinirlari[TD-51-G2,G4-100-30-50-CB] ______________
+
+td = 'TD-51', gereksinim = 'G2,G4', vize = 100, final = 30, but = 50
+beklenen = 'CB'
+
+    @pytest.mark.parametrize("td, gereksinim, vize, final, but, beklenen", [
+        ("TD-47", "G4", 100, 49, None, "FF"),     # TD-47 / G4 (TK-08): final=49 baraj altı
+        ("TD-48", "G4", 100, 50, None, "CB"),     # TD-48 / G4 (TK-09, B5): final=50 barajı geçer, ort. 70
+        ("TD-49", "G4", 100, 51, None, "CB"),     # TD-49 / G4 (TK-09): final=51 baraj üst komşu, 70,6 -> 71
+        ("TD-50", "G2,G4", 100, 80, 49, "FF"),    # TD-50 / G2, G4 (TK-05, TK-08): but=49 baraj altı
+        ("TD-51", "G2,G4", 100, 30, 50, "CB"),    # TD-51 / G2, G4 (TK-05, TK-09): but=50 barajı geçer, ort. 70
+        ("TD-52", "G2,G4", 100, 30, 51, "CB"),    # TD-52 / G2, G4 (TK-05, TK-09): but=51 baraj üst komşu, 70,6 -> 71
+    ])
+    def test_bva_baraj_sinirlari(td, gereksinim, vize, final, but, beklenen):
+        """TD-47..TD-52 / G2, G4 (TK-05, TK-08, TK-09): Baraj sınırı (49, 50, 51) testleri."""
+>       assert harf_notu(vize, final, but) == beklenen
+E       AssertionError: assert 'FF' == 'CB'
+E         
+E         - CB
+E         + FF
+
+tests\test_not_hesaplama.py:135: AssertionError
+_____________ test_bva_baraj_sinirlari[TD-52-G2,G4-100-30-51-CB] ______________
+
+td = 'TD-52', gereksinim = 'G2,G4', vize = 100, final = 30, but = 51
+beklenen = 'CB'
+
+    @pytest.mark.parametrize("td, gereksinim, vize, final, but, beklenen", [
+        ("TD-47", "G4", 100, 49, None, "FF"),     # TD-47 / G4 (TK-08): final=49 baraj altı
+        ("TD-48", "G4", 100, 50, None, "CB"),     # TD-48 / G4 (TK-09, B5): final=50 barajı geçer, ort. 70
+        ("TD-49", "G4", 100, 51, None, "CB"),     # TD-49 / G4 (TK-09): final=51 baraj üst komşu, 70,6 -> 71
+        ("TD-50", "G2,G4", 100, 80, 49, "FF"),    # TD-50 / G2, G4 (TK-05, TK-08): but=49 baraj altı
+        ("TD-51", "G2,G4", 100, 30, 50, "CB"),    # TD-51 / G2, G4 (TK-05, TK-09): but=50 barajı geçer, ort. 70
+        ("TD-52", "G2,G4", 100, 30, 51, "CB"),    # TD-52 / G2, G4 (TK-05, TK-09): but=51 baraj üst komşu, 70,6 -> 71
+    ])
+    def test_bva_baraj_sinirlari(td, gereksinim, vize, final, but, beklenen):
+        """TD-47..TD-52 / G2, G4 (TK-05, TK-08, TK-09): Baraj sınırı (49, 50, 51) testleri."""
+>       assert harf_notu(vize, final, but) == beklenen
+E       AssertionError: assert 'FF' == 'CB'
+E         
+E         - CB
+E         + FF
+
+tests\test_not_hesaplama.py:135: AssertionError
+____________ test_bva_harf_gecis_sinirlari[TD-56-G5-40-50-None-FD] ____________
+
+td = 'TD-56', gereksinim = 'G5', vize = 40, final = 50, but = None
+beklenen = 'FD'
+
+    @pytest.mark.parametrize("td, gereksinim, vize, final, but, beklenen", [
+        ("TD-53", "G5", 31, 51, None, "FF"),   # TD-53 / G5 (TK-10): FF|FD (3) ort. 43,0 -> FF
+        ("TD-54", "G5", 35, 50, None, "FF"),   # TD-54 / G5 (TK-10): FF|FD (2&3) ort. 44,0 -> FF
+        ("TD-55", "G5", 36, 51, None, "FD"),   # TD-55 / G5 (TK-10): FF|FD (2&3) ort. 45,0 -> FD
+        ("TD-56", "G5", 40, 50, None, "FD"),   # TD-56 / G5 (TK-10): FF|FD (3) ort. 46,0 -> FD
+        ("TD-57", "G5", 46, 51, None, "FD"),   # TD-57 / G5 (TK-10): FD|DD (2&3) ort. 49,0 -> FD
+        ("TD-58", "G5", 50, 50, None, "DD"),   # TD-58 / G5 (TK-10): FD|DD (2&3) ort. 50,0 -> DD
+        ("TD-59", "G5", 51, 51, None, "DD"),   # TD-59 / G5 (TK-10): FD|DD (3) ort. 51,0 -> DD
+        ("TD-60", "G5", 54, 54, None, "DD"),   # TD-60 / G5 (TK-10): DD|DC (2&3) ort. 54,0 -> DD
+        ("TD-61", "G5", 55, 55, None, "DC"),   # TD-61 / G5 (TK-10): DD|DC (2&3) ort. 55,0 -> DC
+        ("TD-62", "G5", 59, 59, None, "DC"),   # TD-62 / G5 (TK-10): DC|CC (2&3) ort. 59,0 -> DC
+        ("TD-63", "G5", 60, 60, None, "CC"),   # TD-63 / G5 (TK-10): DC|CC (2&3) ort. 60,0 -> CC
+        ("TD-64", "G5", 69, 69, None, "CC"),   # TD-64 / G5 (TK-10): CC|CB (2&3) ort. 69,0 -> CC
+        ("TD-65", "G5", 70, 70, None, "CB"),   # TD-65 / G5 (TK-10): CC|CB (2&3) ort. 70,0 -> CB
+        ("TD-66", "G5", 79, 79, None, "CB"),   # TD-66 / G5 (TK-10): CB|BB (2&3) ort. 79,0 -> CB
+        ("TD-67", "G5", 80, 80, None, "BB"),   # TD-67 / G5 (TK-10): CB|BB (2&3) ort. 80,0 -> BB
+        ("TD-68", "G5", 84, 84, None, "BB"),   # TD-68 / G5 (TK-10): BB|BA (2&3) ort. 84,0 -> BB
+        ("TD-69", "G5", 85, 85, None, "BA"),   # TD-69 / G5 (TK-10): BB|BA (2&3) ort. 85,0 -> BA
+        ("TD-70", "G5", 89, 89, None, "BA"),   # TD-70 / G5 (TK-10): BA|AA (2&3) ort. 89,0 -> BA
+        ("TD-71", "G5", 90, 90, None, "AA"),   # TD-71 / G5 (TK-10): BA|AA (2&3) ort. 90,0 -> AA
+        ("TD-72", "G5", 91, 91, None, "AA"),   # TD-72 / G5 (TK-10): BA|AA (3) ort. 91,0 -> AA
+        ("TD-73", "G5", 99, 99, None, "AA"),   # TD-73 / G5 (TK-10): AA üst (3) ort. 99,0 -> AA
+        ("TD-74", "G5", 100, 100, None, "AA"), # TD-74 / G5 (TK-10): AA üst (2&3) ort. 100,0 -> AA
+    ])
+    def test_bva_harf_gecis_sinirlari(td, gereksinim, vize, final, but, beklenen):
+        """TD-53..TD-74 / G5 (TK-10): Tam sayı ortalamalı harf notu geçiş sınırları."""
+>       assert harf_notu(vize, final, but) == beklenen
+E       AssertionError: assert 'FF' == 'FD'
+E         
+E         - FD
+E         + FF
+
+tests\test_not_hesaplama.py:168: AssertionError
+____________ test_bva_harf_gecis_sinirlari[TD-58-G5-50-50-None-DD] ____________
+
+td = 'TD-58', gereksinim = 'G5', vize = 50, final = 50, but = None
+beklenen = 'DD'
+
+    @pytest.mark.parametrize("td, gereksinim, vize, final, but, beklenen", [
+        ("TD-53", "G5", 31, 51, None, "FF"),   # TD-53 / G5 (TK-10): FF|FD (3) ort. 43,0 -> FF
+        ("TD-54", "G5", 35, 50, None, "FF"),   # TD-54 / G5 (TK-10): FF|FD (2&3) ort. 44,0 -> FF
+        ("TD-55", "G5", 36, 51, None, "FD"),   # TD-55 / G5 (TK-10): FF|FD (2&3) ort. 45,0 -> FD
+        ("TD-56", "G5", 40, 50, None, "FD"),   # TD-56 / G5 (TK-10): FF|FD (3) ort. 46,0 -> FD
+        ("TD-57", "G5", 46, 51, None, "FD"),   # TD-57 / G5 (TK-10): FD|DD (2&3) ort. 49,0 -> FD
+        ("TD-58", "G5", 50, 50, None, "DD"),   # TD-58 / G5 (TK-10): FD|DD (2&3) ort. 50,0 -> DD
+        ("TD-59", "G5", 51, 51, None, "DD"),   # TD-59 / G5 (TK-10): FD|DD (3) ort. 51,0 -> DD
+        ("TD-60", "G5", 54, 54, None, "DD"),   # TD-60 / G5 (TK-10): DD|DC (2&3) ort. 54,0 -> DD
+        ("TD-61", "G5", 55, 55, None, "DC"),   # TD-61 / G5 (TK-10): DD|DC (2&3) ort. 55,0 -> DC
+        ("TD-62", "G5", 59, 59, None, "DC"),   # TD-62 / G5 (TK-10): DC|CC (2&3) ort. 59,0 -> DC
+        ("TD-63", "G5", 60, 60, None, "CC"),   # TD-63 / G5 (TK-10): DC|CC (2&3) ort. 60,0 -> CC
+        ("TD-64", "G5", 69, 69, None, "CC"),   # TD-64 / G5 (TK-10): CC|CB (2&3) ort. 69,0 -> CC
+        ("TD-65", "G5", 70, 70, None, "CB"),   # TD-65 / G5 (TK-10): CC|CB (2&3) ort. 70,0 -> CB
+        ("TD-66", "G5", 79, 79, None, "CB"),   # TD-66 / G5 (TK-10): CB|BB (2&3) ort. 79,0 -> CB
+        ("TD-67", "G5", 80, 80, None, "BB"),   # TD-67 / G5 (TK-10): CB|BB (2&3) ort. 80,0 -> BB
+        ("TD-68", "G5", 84, 84, None, "BB"),   # TD-68 / G5 (TK-10): BB|BA (2&3) ort. 84,0 -> BB
+        ("TD-69", "G5", 85, 85, None, "BA"),   # TD-69 / G5 (TK-10): BB|BA (2&3) ort. 85,0 -> BA
+        ("TD-70", "G5", 89, 89, None, "BA"),   # TD-70 / G5 (TK-10): BA|AA (2&3) ort. 89,0 -> BA
+        ("TD-71", "G5", 90, 90, None, "AA"),   # TD-71 / G5 (TK-10): BA|AA (2&3) ort. 90,0 -> AA
+        ("TD-72", "G5", 91, 91, None, "AA"),   # TD-72 / G5 (TK-10): BA|AA (3) ort. 91,0 -> AA
+        ("TD-73", "G5", 99, 99, None, "AA"),   # TD-73 / G5 (TK-10): AA üst (3) ort. 99,0 -> AA
+        ("TD-74", "G5", 100, 100, None, "AA"), # TD-74 / G5 (TK-10): AA üst (2&3) ort. 100,0 -> AA
+    ])
+    def test_bva_harf_gecis_sinirlari(td, gereksinim, vize, final, but, beklenen):
+        """TD-53..TD-74 / G5 (TK-10): Tam sayı ortalamalı harf notu geçiş sınırları."""
+>       assert harf_notu(vize, final, but) == beklenen
+E       AssertionError: assert 'FF' == 'DD'
+E         
+E         - DD
+E         + FF
+
+tests\test_not_hesaplama.py:168: AssertionError
+______________ test_karar_tablosu_grup1[TD-78-G2,G4-70-30-80-CB] ______________
+
+td = 'TD-78', gereksinim = 'G2,G4', vize = 70, final = 30, but = 80
+beklenen = 'CB'
+
+    @pytest.mark.parametrize("td, gereksinim, vize, final, but, beklenen", [
+        ("TD-76", "G2,G4", 60, 70, None, "CC"),  # TD-76 / G2, G4 (TK-04, TK-09, K1-R2): but=None, final>=50 -> 66,0 -> CC
+        ("TD-77", "G2,G4", 90, 45, None, "FF"),  # TD-77 / G2, G4 (TK-04, TK-08, K1-R3): but=None, final<50 -> baraj altı FF
+        ("TD-78", "G2,G4", 70, 30, 80, "CB"),    # TD-78 / G2, G4 (TK-05, TK-09, K1-R4): düşük final, yüksek but -> 76,0 -> CB
+        ("TD-79", "G2,G4", 80, 90, 40, "FF"),    # TD-79 / G2, G4 (TK-05, TK-08, K1-R5): yüksek final, düşük but -> baraj altı FF
+    ])
+    def test_karar_tablosu_grup1(td, gereksinim, vize, final, but, beklenen):
+        """TD-76..TD-79 / G2, G4 (TK-04, TK-05, TK-08, TK-09): Karar Tablosu Kural Grubu 1."""
+>       assert harf_notu(vize, final, but) == beklenen
+E       AssertionError: assert 'FF' == 'CB'
+E         
+E         - CB
+E         + FF
+
+tests\test_not_hesaplama.py:189: AssertionError
+______________ test_karar_tablosu_grup1[TD-79-G2,G4-80-90-40-FF] ______________
+
+td = 'TD-79', gereksinim = 'G2,G4', vize = 80, final = 90, but = 40
+beklenen = 'FF'
+
+    @pytest.mark.parametrize("td, gereksinim, vize, final, but, beklenen", [
+        ("TD-76", "G2,G4", 60, 70, None, "CC"),  # TD-76 / G2, G4 (TK-04, TK-09, K1-R2): but=None, final>=50 -> 66,0 -> CC
+        ("TD-77", "G2,G4", 90, 45, None, "FF"),  # TD-77 / G2, G4 (TK-04, TK-08, K1-R3): but=None, final<50 -> baraj altı FF
+        ("TD-78", "G2,G4", 70, 30, 80, "CB"),    # TD-78 / G2, G4 (TK-05, TK-09, K1-R4): düşük final, yüksek but -> 76,0 -> CB
+        ("TD-79", "G2,G4", 80, 90, 40, "FF"),    # TD-79 / G2, G4 (TK-05, TK-08, K1-R5): yüksek final, düşük but -> baraj altı FF
+    ])
+    def test_karar_tablosu_grup1(td, gereksinim, vize, final, but, beklenen):
+        """TD-76..TD-79 / G2, G4 (TK-04, TK-05, TK-08, TK-09): Karar Tablosu Kural Grubu 1."""
+>       assert harf_notu(vize, final, but) == beklenen
+E       AssertionError: assert 'DC' == 'FF'
+E         
+E         - FF
+E         + DC
+
+tests\test_not_hesaplama.py:189: AssertionError
+_____________ test_karar_tablosu_grup2[TD-80-G3,G5-84-85-None-BA] _____________
+
+td = 'TD-80', gereksinim = 'G3,G5', vize = 84, final = 85, but = None
+beklenen = 'BA'
+
+    @pytest.mark.parametrize("td, gereksinim, vize, final, but, beklenen", [
+        ("TD-80", "G3,G5", 84, 85, None, "BA"),  # TD-80 / G3, G5 (TK-07, TK-10, K2-R1): 84,6 -> 85 -> BA
+        ("TD-81", "G3,G5", 89, 90, None, "AA"),  # TD-81 / G3, G5 (TK-07, TK-10, K2-R1): 89,6 -> 90 -> AA
+        ("TD-82", "G3,G5", 49, 50, None, "DD"),  # TD-82 / G3, G5 (TK-07, TK-10, K2-R1): 49,6 -> 50 -> DD
+        ("TD-83", "G3,G5", 29, 55, None, "FD"),  # TD-83 / G3, G5 (TK-07, TK-10, K2-R2): 44,6 -> 45 -> FD
+        ("TD-84", "G3,G5", 82, 83, None, "BB"),  # TD-84 / G3, G5 (TK-07, TK-10, K2-R3): 82,6 -> 83 -> BB
+        ("TD-85", "G3,G5", 34, 50, None, "FF"),  # TD-85 / G3, G5 (TK-07, TK-10, K2-R4): 43,6 -> 44 -> FF
+        ("TD-86", "G3,G5", 85, 84, None, "BB"),  # TD-86 / G3, G5 (TK-07, TK-10, K2-R5): 84,4 -> 84 -> BB
+        ("TD-87", "G3,G5", 36, 50, None, "FF"),  # TD-87 / G3, G5 (TK-07, TK-10, K2-R6): 44,4 -> 44 -> FF
+    ])
+    def test_karar_tablosu_grup2(td, gereksinim, vize, final, but, beklenen):
+        """TD-80..TD-87 / G3, G5 (TK-07, TK-10): Karar Tablosu Kural Grubu 2 (yuvarlama)."""
+>       assert harf_notu(vize, final, but) == beklenen
+E       AssertionError: assert 'BB' == 'BA'
+E         
+E         - BA
+E         + BB
+
+tests\test_not_hesaplama.py:208: AssertionError
+_____________ test_karar_tablosu_grup2[TD-81-G3,G5-89-90-None-AA] _____________
+
+td = 'TD-81', gereksinim = 'G3,G5', vize = 89, final = 90, but = None
+beklenen = 'AA'
+
+    @pytest.mark.parametrize("td, gereksinim, vize, final, but, beklenen", [
+        ("TD-80", "G3,G5", 84, 85, None, "BA"),  # TD-80 / G3, G5 (TK-07, TK-10, K2-R1): 84,6 -> 85 -> BA
+        ("TD-81", "G3,G5", 89, 90, None, "AA"),  # TD-81 / G3, G5 (TK-07, TK-10, K2-R1): 89,6 -> 90 -> AA
+        ("TD-82", "G3,G5", 49, 50, None, "DD"),  # TD-82 / G3, G5 (TK-07, TK-10, K2-R1): 49,6 -> 50 -> DD
+        ("TD-83", "G3,G5", 29, 55, None, "FD"),  # TD-83 / G3, G5 (TK-07, TK-10, K2-R2): 44,6 -> 45 -> FD
+        ("TD-84", "G3,G5", 82, 83, None, "BB"),  # TD-84 / G3, G5 (TK-07, TK-10, K2-R3): 82,6 -> 83 -> BB
+        ("TD-85", "G3,G5", 34, 50, None, "FF"),  # TD-85 / G3, G5 (TK-07, TK-10, K2-R4): 43,6 -> 44 -> FF
+        ("TD-86", "G3,G5", 85, 84, None, "BB"),  # TD-86 / G3, G5 (TK-07, TK-10, K2-R5): 84,4 -> 84 -> BB
+        ("TD-87", "G3,G5", 36, 50, None, "FF"),  # TD-87 / G3, G5 (TK-07, TK-10, K2-R6): 44,4 -> 44 -> FF
+    ])
+    def test_karar_tablosu_grup2(td, gereksinim, vize, final, but, beklenen):
+        """TD-80..TD-87 / G3, G5 (TK-07, TK-10): Karar Tablosu Kural Grubu 2 (yuvarlama)."""
+>       assert harf_notu(vize, final, but) == beklenen
+E       AssertionError: assert 'BA' == 'AA'
+E         
+E         - AA
+E         + BA
+
+tests\test_not_hesaplama.py:208: AssertionError
+_____________ test_karar_tablosu_grup2[TD-82-G3,G5-49-50-None-DD] _____________
+
+td = 'TD-82', gereksinim = 'G3,G5', vize = 49, final = 50, but = None
+beklenen = 'DD'
+
+    @pytest.mark.parametrize("td, gereksinim, vize, final, but, beklenen", [
+        ("TD-80", "G3,G5", 84, 85, None, "BA"),  # TD-80 / G3, G5 (TK-07, TK-10, K2-R1): 84,6 -> 85 -> BA
+        ("TD-81", "G3,G5", 89, 90, None, "AA"),  # TD-81 / G3, G5 (TK-07, TK-10, K2-R1): 89,6 -> 90 -> AA
+        ("TD-82", "G3,G5", 49, 50, None, "DD"),  # TD-82 / G3, G5 (TK-07, TK-10, K2-R1): 49,6 -> 50 -> DD
+        ("TD-83", "G3,G5", 29, 55, None, "FD"),  # TD-83 / G3, G5 (TK-07, TK-10, K2-R2): 44,6 -> 45 -> FD
+        ("TD-84", "G3,G5", 82, 83, None, "BB"),  # TD-84 / G3, G5 (TK-07, TK-10, K2-R3): 82,6 -> 83 -> BB
+        ("TD-85", "G3,G5", 34, 50, None, "FF"),  # TD-85 / G3, G5 (TK-07, TK-10, K2-R4): 43,6 -> 44 -> FF
+        ("TD-86", "G3,G5", 85, 84, None, "BB"),  # TD-86 / G3, G5 (TK-07, TK-10, K2-R5): 84,4 -> 84 -> BB
+        ("TD-87", "G3,G5", 36, 50, None, "FF"),  # TD-87 / G3, G5 (TK-07, TK-10, K2-R6): 44,4 -> 44 -> FF
+    ])
+    def test_karar_tablosu_grup2(td, gereksinim, vize, final, but, beklenen):
+        """TD-80..TD-87 / G3, G5 (TK-07, TK-10): Karar Tablosu Kural Grubu 2 (yuvarlama)."""
+>       assert harf_notu(vize, final, but) == beklenen
+E       AssertionError: assert 'FF' == 'DD'
+E         
+E         - DD
+E         + FF
+
+tests\test_not_hesaplama.py:208: AssertionError
+_____________ test_karar_tablosu_grup2[TD-83-G3,G5-29-55-None-FD] _____________
+
+td = 'TD-83', gereksinim = 'G3,G5', vize = 29, final = 55, but = None
+beklenen = 'FD'
+
+    @pytest.mark.parametrize("td, gereksinim, vize, final, but, beklenen", [
+        ("TD-80", "G3,G5", 84, 85, None, "BA"),  # TD-80 / G3, G5 (TK-07, TK-10, K2-R1): 84,6 -> 85 -> BA
+        ("TD-81", "G3,G5", 89, 90, None, "AA"),  # TD-81 / G3, G5 (TK-07, TK-10, K2-R1): 89,6 -> 90 -> AA
+        ("TD-82", "G3,G5", 49, 50, None, "DD"),  # TD-82 / G3, G5 (TK-07, TK-10, K2-R1): 49,6 -> 50 -> DD
+        ("TD-83", "G3,G5", 29, 55, None, "FD"),  # TD-83 / G3, G5 (TK-07, TK-10, K2-R2): 44,6 -> 45 -> FD
+        ("TD-84", "G3,G5", 82, 83, None, "BB"),  # TD-84 / G3, G5 (TK-07, TK-10, K2-R3): 82,6 -> 83 -> BB
+        ("TD-85", "G3,G5", 34, 50, None, "FF"),  # TD-85 / G3, G5 (TK-07, TK-10, K2-R4): 43,6 -> 44 -> FF
+        ("TD-86", "G3,G5", 85, 84, None, "BB"),  # TD-86 / G3, G5 (TK-07, TK-10, K2-R5): 84,4 -> 84 -> BB
+        ("TD-87", "G3,G5", 36, 50, None, "FF"),  # TD-87 / G3, G5 (TK-07, TK-10, K2-R6): 44,4 -> 44 -> FF
+    ])
+    def test_karar_tablosu_grup2(td, gereksinim, vize, final, but, beklenen):
+        """TD-80..TD-87 / G3, G5 (TK-07, TK-10): Karar Tablosu Kural Grubu 2 (yuvarlama)."""
+>       assert harf_notu(vize, final, but) == beklenen
+E       AssertionError: assert 'FF' == 'FD'
+E         
+E         - FD
+E         + FF
+
+tests\test_not_hesaplama.py:208: AssertionError
+_______________ test_TD88_eksik_dal_negatif_ortalama_dongu_sonu _______________
+
+    def test_TD88_eksik_dal_negatif_ortalama_dongu_sonu():
+        """TD-88 / G1 (TK-02): Eksik dal 27->30 ve satır 30 (return 'FF') için ek test.
+    
+        Kaynak kod incelemesi:
+          - `vize` ve `final` 0-100 aralığında doğrulandığından geçerli girdilerle
+            `yuvarlanmis >= 0` olur ve `HARF_ARALIKLARI` sonundaki `(0, "FF")`
+            nedeniyle satır 27->30 dalı (satır 30: `return "FF"`) asla çalışmaz.
+          - Ancak `but` parametresi `_not_dogrula` ile doğrulanmadığı için
+            yeterince küçük negatif bir `but` değeri (ör. -50) verildiğinde:
+            ortalama = 70*0.40 + (-50)*0.60 = -2.0 -> `yuvarlanmis = -2` olur.
+            Döngü tüm aralıkları tüketir, 27->30 dalı ve satır 30 yürütülür.
+          - Test esası G1 gereği geçersiz `but=-50` için `ValueError` beklenir;
+            kod `ValueError` fırlatmak yerine satır 30'dan `'FF'` döndürdüğü için
+            test başarısız olur ve hatayı (G1 eksik doğrulama) kanıtlar.
+        """
+>       with pytest.raises(ValueError):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE ValueError
+
+tests\test_not_hesaplama.py:230: Failed
+=========================== short test summary info ===========================
+FAILED tests/test_not_hesaplama.py::test_TD14_gecerli_but_final_yerine_gecer
+FAILED tests/test_not_hesaplama.py::test_ep_gecersiz_girdiler[TD-15-G1-70-70--3]
+FAILED tests/test_not_hesaplama.py::test_ep_gecersiz_girdiler[TD-16-G1-70-70-110]
+FAILED tests/test_not_hesaplama.py::test_ep_gecersiz_girdiler[TD-17-G1-70-70-60.5]
+FAILED tests/test_not_hesaplama.py::test_ep_gecersiz_girdiler[TD-18-G1-70-70-True]
+FAILED tests/test_not_hesaplama.py::test_ep_gecersiz_girdiler[TD-19-G1-70-70-60]
+FAILED tests/test_not_hesaplama.py::test_ep_harf_notu_cikti_paylari[TD-23-G3,G5-100-50-None-CB]
+FAILED tests/test_not_hesaplama.py::test_bva_gecersiz_sinirlar[TD-41-G1-70-70--1]
+FAILED tests/test_not_hesaplama.py::test_bva_gecersiz_sinirlar[TD-46-G1-70-70-101]
+FAILED tests/test_not_hesaplama.py::test_bva_gecerli_girdi_sinirlari[TD-42-G1,G2,G4-70-70-0-FF]
+FAILED tests/test_not_hesaplama.py::test_bva_baraj_sinirlari[TD-48-G4-100-50-None-CB]
+FAILED tests/test_not_hesaplama.py::test_bva_baraj_sinirlari[TD-50-G2,G4-100-80-49-FF]
+FAILED tests/test_not_hesaplama.py::test_bva_baraj_sinirlari[TD-51-G2,G4-100-30-50-CB]
+FAILED tests/test_not_hesaplama.py::test_bva_baraj_sinirlari[TD-52-G2,G4-100-30-51-CB]
+FAILED tests/test_not_hesaplama.py::test_bva_harf_gecis_sinirlari[TD-56-G5-40-50-None-FD]
+FAILED tests/test_not_hesaplama.py::test_bva_harf_gecis_sinirlari[TD-58-G5-50-50-None-DD]
+FAILED tests/test_not_hesaplama.py::test_karar_tablosu_grup1[TD-78-G2,G4-70-30-80-CB]
+FAILED tests/test_not_hesaplama.py::test_karar_tablosu_grup1[TD-79-G2,G4-80-90-40-FF]
+FAILED tests/test_not_hesaplama.py::test_karar_tablosu_grup2[TD-80-G3,G5-84-85-None-BA]
+FAILED tests/test_not_hesaplama.py::test_karar_tablosu_grup2[TD-81-G3,G5-89-90-None-AA]
+FAILED tests/test_not_hesaplama.py::test_karar_tablosu_grup2[TD-82-G3,G5-49-50-None-DD]
+FAILED tests/test_not_hesaplama.py::test_karar_tablosu_grup2[TD-83-G3,G5-29-55-None-FD]
+FAILED tests/test_not_hesaplama.py::test_TD88_eksik_dal_negatif_ortalama_dongu_sonu
+======================== 23 failed, 71 passed in 0.25s ========================
