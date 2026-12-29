@@ -50,7 +50,34 @@
 
 ---
 
-## 2. Bulunan 5 Kök Hata (H-01 – H-05) — 30 Saniyelik Özet Kartları
+## 2. Temel Yazılım Testi Kavramları Sözlüğü (Kendi Projemizden Örneklerle)
+
+Savunmada hoca *"Test esası ile test nesnesi farkı ne?"*, *"Test koşulu nedir?"*, *"Dal kapsaması ne demek?"* gibi temel kavramları sorabilir. Her kavramın **sade anlamı + bizim projeden somut örneği** aşağıdadır:
+
+| Kavram | Sade Anlamı (Tek Cümle) | Bizim Projedeki Somut Örneği |
+| :--- | :--- | :--- |
+| **Test Nesnesi** *(Test Object)* | Test ettiğimiz yazılım, modül veya fonksiyonun kendisi. | `sistemler/not_hesaplama.py` içindeki `harf_notu` fonksiyonu. |
+| **Test Esası** *(Test Basis)* | Sistemin **doğru olarak ne yapması gerektiğini** söyleyen kaynak doküman (kod değil, gereksinimlerdir!). | Ödev yönergesindeki `G1–G5` gereksinimleri ve *"geçersiz girdilerde `ValueError`"* kuralı. |
+| **Test Koşulu** *(Test Condition)* | Test esasından çıkardığımız, *"neyi test edeceğimizi"* söyleyen genel kontrol maddesi. | `TK-01` – `TK-10` (ör. `TK-08`: *"Etkin final 50'nin altındaysa FF dönmesi"*). |
+| **Test Durumu** *(Test Case)* | Bir test koşulunu somut girdi, ön koşul ve kesin beklenen sonuçla sınayan tekil senaryo. | `TD-01` – `TD-88` (ör. `TD-47`: girdi `(100, 49, None)`, beklenen `"FF"`). |
+| **İzlenebilirlik** *(Traceability)* | Hangi gereksinimin hangi test koşuluna ve hangi test durumuna bağlandığını gösteren eşleşme tablosu. | `G4 → TK-08 → TD-47`. Canlı görevde bir kural değişince hangi testlerin güncelleneceğini buradan anında görürüz. |
+| **Kara Kutu Testi** *(Black-Box)* | Kodun içine hiç bakmadan, yalnızca gereksinimlere göre girdi–çıktı odaklı test tasarımı. | Oğuzhan'ın hazırladığı EP, BVA ve Karar Tablosu testleri (`TD-01`–`TD-87`). |
+| **Denklik Payları** *(EP)* | Aynı davranışı üretmesi beklenen girdileri gruplara (paylara) ayırıp her gruptan 1 temsilci ile test etmek. | 21 girdi payı (`0–100`, `<0`, `>100`, `float`, `bool`, `str`, `None`) + 10 çıktı payı (9 harf + `ValueError`) = **31 pay (%100)**. |
+| **Sınır Değer Analizi** *(BVA)* | Hatalar en çok aralık uçlarında çıktığı için sınır noktalarını test etme tekniği. **2 değerli:** sınır + dış komşu (`49, 50`). **3 değerli:** alt + sınır + üst (`49, 50, 51`). | Barajda `49→FF`, `50→FF (Fail)`, `51→CB` üçlüsü hatanın tam `<= 50` (`H-03`) olduğunu kanıtladı. |
+| **Karar Tablosu** *(Decision Table)* | Birden fazla koşulun kombinasyonlarını ve sonuçlarını tablo yapıp, sonucu değiştirmeyen koşulları `-` ile sadeleştirme tekniği. | Grup 1 (geçerlilik, büt, baraj: `16→5` kural) ve Grup 2 (yuvarlama & harf: `8→6` kural). |
+| **Beyaz Kutu Testi** *(White-Box)* | Kodun iç yapısını (satırları, `if/for` dallarını) okuyarak yapılan test ve kapsama ölçümü. | Talha'nın `coverage` ölçümü ve erişilemez görünen satır 30 için yazdığı `TD-88`. |
+| **İfade Kapsaması** *(Statement)* | Koddaki çalıştırılabilir satırların yüzde kaçının testler sırasında yürütüldüğü. | İlk ölçüm `18/19 (%94,7)`, `TD-88` sonrası `19/19 (%100)`. |
+| **Dal Kapsaması** *(Branch)* | Koddaki her `if`/`for` kararının hem `True` hem `False` yönlerinin yüzde kaçının çalıştırıldığı (ifade kapsamından daha güçlüdür). | İlk ölçüm `9/10 (%90,0)`, `TD-88` sonrası `10/10 (%100)`. |
+| **Keşif Testi & Şartname** *(Charter)* | Sabit adımlar olmadan, belirli bir süre (30–45 dk) ve hedefle testçinin deneyimiyle sistemi kurcalaması; **Şartname** bu oturumun hedef/kaynak/amaç planıdır. | İsmail'in 40 dakikalık Ek B oturumu (5 hatayı doğruladı + `float("inf") → OverflowError` buldu). |
+| **Hata Tahmini** *(Error Guessing)* | *"Geliştiriciler burada genelde neyi unutur?"* tecrübesiyle özel tuzak girdiler denemek. | Python'da `but=0` falsy (`H-04`), `bool` alt sınıfı (`H-01`), `int()` kırpma (`H-05`). |
+| **Hata Maskelemesi** *(Coincidental Correctness)* | Kodda hata olmasına rağmen testin yanlış daldan aynı çıktıyı vererek tesadüfen geçmesi veya bir hatanın diğerini gizlemesi. | `TD-28 (20, 50)` baraj hatasıyla `"FF"` dönüp tesadüfen geçti; `TD-82 (49, 50)`'de `H-03` hatası `H-05`'i gizledi. |
+| **Önem (Severity) vs Öncelik (Priority)** | **Severity:** Hatanın kullanıcıya/sisteme verdiği zararın büyüklüğü. **Priority:** Düzeltme aciliyeti. | `H-02` (bütünleme barajı): geçen öğrenci kaldığı için Severity **Kritik**, hemen düzeltilmeli → Priority **Yüksek**. |
+| **Ürün Riski** *(Product Risk)* | Sistemin hatalı çalışmasının yol açabileceği zarar olasılığı (`Risk Düzeyi = Olasılık × Etki`). Test önceliğini belirler. | `R1` Baraj (`4×5=20`), `R2` Bütünleme (`4×5=20`), `R3` Yuvarlama (`4×4=16`). |
+| **Kullanıcı Hikâyesi, INVEST, Given/When/Then** | Özelliği kullanıcı gözünden anlatan cümle (*Bir… olarak…*), hikâyenin 6'lı kalite kontrolü (**INVEST**), ve test edilebilir kabul koşulları (**Given** ön koşul / **When** eylem / **Then** sonuç). | Bileşen 5'teki öğrenci harf notu hikâyesi ve `KK-01` – `KK-05` kabul kriterleri. |
+
+---
+
+## 3. Bulunan 5 Kök Hata (H-01 – H-05) — 30 Saniyelik Özet Kartları
 
 | Hata | Ne Oluyor? (Tek Cümle) | Kod Satırı | Örnek Çağrı (Beklenen → Gerçekleşen) | Hangi Teknik Buldu? |
 | :---: | :--- | :---: | :--- | :--- |
@@ -62,11 +89,11 @@
 
 ---
 
-## 3. Oğuzhan'ın Bölümünü Adın Gibi Bil (İsmail & Talha İçin Kara Kutu Rehberi)
+## 4. Oğuzhan'ın Bölümünü Adın Gibi Bil (İsmail & Talha İçin Kara Kutu Rehberi)
 
 Hoca **İsmail** veya **Talha**'ya kara kutu tablolarından soru sorduğunda şu 4 noktayı net bilmeniz yeterli:
 
-### 3.1. Denklik Payları (EP) — Neden 31 Pay?
+### 4.1. Denklik Payları (EP) — Neden 31 Pay?
 * **Girdi payları (21):**
   * `vize` için 7 pay: 1 geçerli (`0..100 int`) + 6 geçersiz (`<0`, `>100`, `float`, `bool`, `str`, `None`).
   * `final` için 7 pay: aynı 1 geçerli + 6 geçersiz.
@@ -75,14 +102,14 @@ Hoca **İsmail** veya **Talha**'ya kara kutu tablolarından soru sorduğunda şu
 * **Kapsama oranı:** `(31 / 31) × 100 = %100`.
 * **Tek geçersiz girdi prensibi:** Aynı testte birden fazla geçersiz girdi verilirse (ör. `(-5, "80")`), ilk parametre hata fırlatıp ikinci parametrenin hatasını gizler (*hata maskelemesi*). Bu yüzden `TD-02`–`TD-19`'da her seferinde yalnızca **tek bir** parametre geçersiz seçildi.
 
-### 3.2. 2 Değerli vs 3 Değerli BVA — Somut Farkı Nasıl Anlatırsın?
+### 4.2. 2 Değerli vs 3 Değerli BVA — Somut Farkı Nasıl Anlatırsın?
 * **2 değerli BVA:** Sınırın kendisi ve hemen dışındaki komşu (`49, 50` veya `-1, 0` / `100, 101`).
 * **3 değerli BVA:** Sınırın altı, kendisi ve üstü (`49, 50, 51` veya `-1, 0, 1` / `99, 100, 101`).
 * **Projemizdeki altın örnek:**
   * `final` barajında `TD-47 (49 → FF)`, `TD-48 (50 → FF, FAIL!)`, `TD-49 (51 → CB)` üçlüsü: `49` ve `51` doğru çalışıp sadece `50` yanlış çalıştığı için hatanın tam olarak `< 50` yerine `<= 50` (**H-03**) olduğu kanıtlandı.
   * `but` barajında `TD-51 (100, 30, 50 → FF)` ve `TD-52 (100, 30, 51 → FF)` **ikisi birden** fail olunca, sorunun `50` sınırı değil eski `final=30` üzerinden baraj bakılması (**H-02**) olduğu anında ayırt edildi.
 
-### 3.3. İki Karar Tablosu — Hangi Sütunlar Neden Birleştirildi?
+### 4.3. İki Karar Tablosu — Hangi Sütunlar Neden Birleştirildi?
 * **Neden 2 tablo?** Yönerge gereği durum geçişi yalnızca Sistem 5 ve 8'de zorunlu; Sistem 3 durumsuz (*stateless*) olduğundan 2 farklı kural grubu için karar tablosu yaptık:
   1. **Kural Grubu 1 (Geçerlilik, Bütünleme, Baraj — `G1, G2, G4`):** 4 koşul (`K1: Girdiler geçerli mi?`, `K2: but var mı?`, `K3: final>=50?`, `K4: but>=50?`) → `2^4 = 16` sütun → **5 kurala sadeleşti**:
      * `S9–S16 → K1-R1`: Girdiler geçersizse (`K1=H`) diğer koşullar önemsiz (`-`), direkt `ValueError`.
@@ -92,13 +119,13 @@ Hoca **İsmail** veya **Talha**'ya kara kutu tablolarından soru sorduğunda şu
      * `S5, S7 → K2-R5` ve `S6, S8 → K2-R6`: Ondalık `.0/.2/.4` ise (`K1=H`) aşağı yuvarlanır ve tam kısım değişmez; dolayısıyla `K2` (eşik-1 olup olmaması) harf değiştirmez (`-`).
      * **Kritik bilgi:** `H-05` (`int()` kırpma) hatasını kara kutuda yakalayan **tek teknik** bu 2. tablo oldu (`TD-80, 81, 83`).
 
-### 3.4. Hata Maskelemesi (*Coincidental Correctness*)
+### 4.4. Hata Maskelemesi (*Coincidental Correctness*)
 * `TD-28 (20, 50)`, `TD-54 (35, 50)`, `TD-85 (34, 50)` ve `TD-87 (36, 50)`: Hepsinde beklenen `"FF"` idi. Kod `final=50` yüzünden yanlışlıkla baraj satırından `"FF"` döndü, ortalama hesabına bile girmedi; ama çıktı `"FF"` tuttuğu için testler **tesadüfen geçti**.
 * `TD-82 (49, 50)`: `49,6 → 50 "DD"` yuvarlamasını test etmek için yazılmıştı ama `final=50` olduğu için önce **H-03** tetiklenip `"FF"` döndürdü ve **H-05** yuvarlama hatasını maskeledi.
 
 ---
 
-## 4. Talha'nın Bölümünü Adın Gibi Bil (İsmail & Oğuzhan İçin Beyaz Kutu Rehberi)
+## 5. Talha'nın Bölümünü Adın Gibi Bil (İsmail & Oğuzhan İçin Beyaz Kutu Rehberi)
 
 Hoca **İsmail** veya **Oğuzhan**'a beyaz kutu ve kapsama sorusu sorduğunda şu 4 noktayı net bilmeniz yeterli:
 
@@ -119,7 +146,7 @@ Hoca **İsmail** veya **Oğuzhan**'a beyaz kutu ve kapsama sorusu sorduğunda ş
 
 ---
 
-## 5. İsmail'in Bölümünü Adın Gibi Bil (Oğuzhan & Talha İçin Test Yönetimi Rehberi)
+## 6. İsmail'in Bölümünü Adın Gibi Bil (Oğuzhan & Talha İçin Test Yönetimi Rehberi)
 
 Hoca **Oğuzhan** veya **Talha**'ya belirsizlik, risk, kullanıcı hikâyesi, keşif testi veya değerlendirmeden soru sorduğunda:
 
@@ -147,7 +174,7 @@ Hoca **Oğuzhan** veya **Talha**'ya belirsizlik, risk, kullanıcı hikâyesi, ke
 
 ---
 
-## 6. Canlı Görev (4 Dakika — 10 Puan) Altın Algoritması ve 6 Senaryo
+## 7. Canlı Görev (4 Dakika — 10 Puan) Altın Algoritması ve 6 Senaryo
 
 Hoca *"Şimdi şu kuralı değiştiriyorum, ne değişir?"* dediğinde **hiç paniklemeden şu 4 cümle kalıbını sırayla söyleyin:**
 1. *"Bu değişiklik **G?** gereksinimini ve **TK-?** test koşulunu etkiler."*
@@ -166,7 +193,7 @@ Hoca *"Şimdi şu kuralı değiştiriyorum, ne değişir?"* dediğinde **hiç pa
 
 ---
 
-## 7. Çapraz Sorgu Bankosu — 16 Hızlı Soru & Net Cevap
+## 8. Çapraz Sorgu Bankosu — 16 Hızlı Soru & Net Cevap
 
 1. **Kodda neden değişiklik yapmadınız?** → Yönerge gereği amaç hataları düzeltmek değil, sistematik tekniklerle bulmak, kanıtlamak ve raporlamaktır.
 2. **Kaç hata buldunuz, en kritikleri hangileri?** → 5 kök hata (`H-01`–`H-05`). En kritikleri doğrudan geçme/kalmayı bozan `H-02` (bütünleme barajı), `H-03` (`final=50`) ve `H-04` (`but=0`).
@@ -187,9 +214,9 @@ Hoca *"Şimdi şu kuralı değiştiriyorum, ne değişir?"* dediğinde **hiç pa
 
 ---
 
-## 8. 20 Dakikalık Grup Provası Planı (Sunumdan Önce Birlikte Yapın)
+## 9. 20 Dakikalık Grup Provası Planı (Sunumdan Önce Birlikte Yapın)
 
 1. **0–6. dakika:** Kronometre açıp `Grup_C_Sunum_Slayti.pdf` üstünden sırayla 2'şer dakika konuşun (süreyi aşmayın!).
 2. **6–12. dakika:** Çapraz soru alıştırması — İsmail Oğuzhan'a Talha'nın `TD-88` sorusunu, Oğuzhan Talha'ya `S5/S7` birleştirmesini, Talha İsmail'e `B4 (.5)` ve maskelemeyi sorsun.
-3. **12–18. dakika:** Bölüm 6'daki canlı görev tablosundan rastgele 2 senaryo seçip 4 adımlı kalıpla 1'er dakikada sözlü anlatın.
+3. **12–18. dakika:** Bölüm 7'deki canlı görev tablosundan rastgele 2 senaryo seçip 4 adımlı kalıpla 1'er dakikada sözlü anlatın.
 4. **18–20. dakika:** `Grup_C_Mini_Test_Projesi_Teslim.zip` dosyasının sisteme yüklendiğini son kez kontrol edin.
